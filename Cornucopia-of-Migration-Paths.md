@@ -20,7 +20,7 @@ There are many ways to migrate from AngularJS to Angular and sometimes it can be
 
 ## <a name="conv"></a> Code Conversion
 #### Available Tools
-* [Angular Copilot](https://angulardoc.github.io/#/products) free and paid software will convert your legacy app to an Angular app for you.
+* [Angular Copilot's](https://angulardoc.github.io/#/products) free and paid software will convert your legacy app to an Angular app for you.
 
 ## <a name="route"></a> Routers
 ### Continue with your existing router
