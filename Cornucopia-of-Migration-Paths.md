@@ -1,0 +1,22 @@
+There are many ways to migrate from AngularJS to Angular and sometimes it can be challenging to know which path is right for you. Luckily, we have consolidated all the main paths we know of today for migrating and will at least help you understand the key differences and benefits of each.
+
+ - [Migration Map](#map)
+ - [Rewrite](#rewrite)
+ - [ngUpgrade](#ngupgrade)
+ - [Angular Elements](#elements)
+ - [Code Conversion](#conv)
+ - [Routers](#route)
+
+## <a name="map"></a> Migration Map
+## <a name="rewrite"></a> Rewrite
+## <a name="ngupgrade"></a> ngUpgrade
+### ngUpgrade Full
+### ngUpgrade Lite
+## <a name="elements"></a> Angular Elements
+## <a name="conv"></a> Code Conversion
+### Angular Copilot
+## <a name="route"></a> Routers
+### Continue with your existing router
+### UI Router
+### AngularJS Router to Angular Router
+### Unified Router
