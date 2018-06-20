@@ -14,12 +14,13 @@ There are many ways to migrate from AngularJS to Angular and sometimes it can be
 ## <a name="ngupgrade"></a> ngUpgrade
 #### Available Tools
 * [ngUpgrade](https://angular.io/guide/upgrade#upgrading-from-angularjs-to-angular) documentation will guide you on how to use this migration path. 
-* Sam Julien's video [tutorial](https://scotch.io/tutorials/get-started-with-ngupgrade-going-from-angularjs-to-angular) guide on how to upgrade using ngUpgrade. 
+* Sam Julien's paid video [tutorial](https://scotch.io/tutorials/get-started-with-ngupgrade-going-from-angularjs-to-angular) guide on how to upgrade using ngUpgrade.
 
 ## <a name="elements"></a> Angular Elements
 
 ## <a name="conv"></a> Code Conversion
-### Angular Copilot
+#### Available Tools
+* [Angular Copilot](https://angulardoc.github.io/#/products) free and paid software will convert your legacy app to an Angular app for you.
 
 ## <a name="route"></a> Routers
 ### Continue with your existing router
