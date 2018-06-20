@@ -1,3 +1,5 @@
+![](https://angular.io/assets/images/logos/angular/logo-nav@2x.png)
+
 * [Home](https://github.com/ellamaolson/BetaForum/wiki)
 * [Why Upgrade?](https://github.com/ellamaolson/BetaForum/wiki/Why-Upgrade%3F)
 * [Cornucopia of Migration Paths](https://github.com/ellamaolson/BetaForum/wiki/Cornucopia-of-Migration-Paths)
