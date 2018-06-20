@@ -8,13 +8,19 @@ There are many ways to migrate from AngularJS to Angular and sometimes it can be
  - [Routers](#route)
 
 ## <a name="map"></a> Migration Map
+
 ## <a name="rewrite"></a> Rewrite
+
 ## <a name="ngupgrade"></a> ngUpgrade
-### ngUpgrade Full
-### ngUpgrade Lite
+#### Available Tools
+* [ngUpgrade](https://angular.io/guide/upgrade#upgrading-from-angularjs-to-angular) documentation will guide you on how to use this migration path. 
+* Sam Julien's video [tutorial](https://scotch.io/tutorials/get-started-with-ngupgrade-going-from-angularjs-to-angular) guide on how to upgrade using ngUpgrade. 
+
 ## <a name="elements"></a> Angular Elements
+
 ## <a name="conv"></a> Code Conversion
 ### Angular Copilot
+
 ## <a name="route"></a> Routers
 ### Continue with your existing router
 ### UI Router
