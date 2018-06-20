@@ -4,6 +4,6 @@ If you are one of those engineers who believes they have hit the gold mine with 
 
 ## Benefits of Using Angular
 
-### Similarities and Crossovers 
+## Similarities and Crossovers 
 
-### Major Differences
+## Major Differences
