@@ -1,4 +1,4 @@
-There are many ways to migrate from AngularJS to Angular and sometimes it can be challenging to know which path is right for you. Luckily, we have consolidated all the main paths we know of today for migrating and will at least help you understand the key differences and benefits of each.
+There are many ways to migrate from AngularJS to Angular and sometimes it can be challenging to know which path is right for you. Luckily, we have consolidated all the main paths we know of today for migrating and will at least help you understand the key differences and benefits of each. Each migration path is detailed with what is necessary to begin migration and links for migration steps.
 
  - [Migration Map](#map)
  - [Rewrite](#rewrite)
