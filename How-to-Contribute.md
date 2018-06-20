@@ -1,0 +1,1 @@
+Follow the guide in [CONTRIBUTING.md](https://github.com/ellamaolson/BetaForum/blob/master/CONTRIBUTING.md).
