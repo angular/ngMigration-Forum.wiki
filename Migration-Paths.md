@@ -42,5 +42,5 @@ There are many ways to migrate from AngularJS to Angular and sometimes it can be
 
 # <a name="other"></a> Other
 ## ng-metadata
-###Awesome Tools
-* Check out this github repo to use this opensource tool [ng-metadata](https://github.com/ngParty/ng-metadata).
+### Awesome Tools
+* Check out this github repo [ng-metadata](https://github.com/ngParty/ng-metadata) to use this opensource tool.
