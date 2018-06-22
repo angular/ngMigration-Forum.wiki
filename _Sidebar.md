@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/ellamaolson/BetaForum/wiki)
 * [Why Upgrade?](https://github.com/ellamaolson/BetaForum/wiki/Why-Upgrade%3F)
-* [Cornucopia of Migration Paths](https://github.com/ellamaolson/BetaForum/wiki/Cornucopia-of-Migration-Paths)
+* [Migration Paths](https://github.com/ellamaolson/BetaForum/wiki/Migration-Paths)
 * [Awesome Tools](https://github.com/ellamaolson/BetaForum/wiki/Awesome-Tools)
 * [Helpful Articles, Talks, and Presentations](https://github.com/ellamaolson/BetaForum/wiki/Helpful-Articles,-Talks,-and-Presentations)
 * [Examples](https://github.com/ellamaolson/BetaForum/wiki/Examples)
