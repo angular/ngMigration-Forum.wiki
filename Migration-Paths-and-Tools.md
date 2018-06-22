@@ -37,10 +37,10 @@ case for the tool.
 ## Continue with your existing router
 ### Awesome Tools
 
-## UI Router
+## UI Router Hybrid
 ### Awesome Tools
 
-## AngularJS Router to Angular Router
+## Angular Router Hybrid
 ### Awesome Tools
 
 ## Unified Router
