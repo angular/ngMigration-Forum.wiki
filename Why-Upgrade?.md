@@ -13,7 +13,11 @@ Incredible Tooling
 Loved By Millions
 * From prototype through global deployment, Angular delivers the productivity and scalable infrastructure that supports Google's largest applications.
 
-## AngularJS vs. Angular Comparison
+## How to Sell Upgrading
+Worried that you can't sell your boss or coworkers on putting in the time and resources to upgrade? You know that Angular is awesome, but don't know how to tell everyone else that? You have come to the right place then. 
+
+Here are some reasons to upgrade:
+1. AngularJS is now in Longer Term Support, meaning that no new features will be released, but  major bugs will continue to be fixed. 
 
 ### Similarities and Crossovers 
 
