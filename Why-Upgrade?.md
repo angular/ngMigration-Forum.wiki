@@ -18,6 +18,7 @@ Worried that you can't sell your boss or coworkers on putting in the time and re
 
 Here are some reasons to upgrade:
 1. AngularJS is now in Longer Term Support, meaning that no new features will be released, but  major bugs will continue to be fixed. 
+2. Can build web applications
 
 ### Similarities and Crossovers 
 
