@@ -44,6 +44,8 @@ You can use code converters to help with the incremental migration process. Thou
 
 ## Rewriting From Scratch
 
+Though incremental migration can be great for large applications, smaller apps can find rewriting from scratch to be a simpler approach. Rewriting offers some unique benefits in that you can start new 
+
 ## Other
 
 ### ng-metadata
