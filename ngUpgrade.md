@@ -1,5 +1,3 @@
-## Upgrading with ngUpgrade
-
 The ngUpgrade library in Angular is a very useful tool for upgrading
 anything but the smallest of applications. With it you can mix and match
 AngularJS and Angular components in the same application and have them interoperate
@@ -7,7 +5,7 @@ seamlessly. That means you don't have to do the upgrade work all at once,
 since there's a natural coexistence between the two frameworks during the
 transition period.
 
-### How ngUpgrade Works
+## How ngUpgrade Works
 
 One of the primary tools provided by ngUpgrade is called the `UpgradeModule`.
 This is a module that contains utilities for bootstrapping and managing hybrid
@@ -43,18 +41,18 @@ There are six key steps for preparing your app for ngUpgrade from AngularJS to A
 
 [Follow the AngularJS Style Guide](#follow-the-angular-styleguide)
 
-1. [Rule of 1](#rule)
-2. [Feature-By-Feature](#feature)
+1. [Rule of 1](#rule-of-1)
+2. [Feature-By-Feature](#feature-by-feature)
     
-[Language Updates](#lang)
+[Language Updates](#language-updates)
 
-3. [Using a Module Loader](#module)
-4. [Migrating to TypeScript](#ts)
-5. [Package Manager](#pm)
+3. [Using a Module Loader](#using-a-module-loader)
+4. [Migrating to TypeScript](#migrating-to-typescript)
+5. [Package Manager](#package-manager)
      
-[Architectural Changes](#arch)
+[Architectural Changes](#architectural-changes)
 
-6. [Updating to AngularJS 1.5+](#ajs)
+6. [Updating AngularJS](#updating-angularjs)
 
 
 ### Follow the AngularJS Style Guide
@@ -155,7 +153,7 @@ Make sure you are using either npm or yarn as your package manager instead of Bo
 ### Architectural Changes
 
  
-####  Updating to AngularJS 1.5
+####  Updating AngularJS
 There is a large shift in the architecture of AngularJS between versions 1.4 and 1.5. In order to prepare for ngUpgrade, you need to be using AngularJS versions 1.5+ and follow the guidelines for directive attributes. 
 
 
