@@ -13,17 +13,22 @@ There are many ways to migrate from AngularJS to Angular and sometimes it can be
 
 ## Paths Overview
 
-There are several ways to migrate from AngularJS to Angular, whether it is incrementally upgrading, incrementally downgrading, or rewriting from scratch. Incrementally upgrading involves ngUpgrade, hybrid routing, and code conversion. Incrementally downgrading includes angular elements and hybrid routing. Keep in mind that you can follow one or multiple of these migration paths as some are dependent on others.
+There are several ways to migrate from AngularJS to Angular, whether it is incrementally upgrading, incrementally downgrading, or rewriting from scratch. Incrementally upgrading involves ngUpgrade, hybrid routing, and code conversion. Incrementally downgrading includes angular elements and hybrid routing. Keep in mind that you can use one or multiple of these migration paths for your application.
 
-Here is a quick overview of each migrating path to help you decide what is right for you. To learn more about each individual migration path, visit their pages found in the sidebar.
+Here is a quick overview of each migration path to help you decide what is right for you. To learn more about each individual migration path, visit their pages found in the sidebar.
 
 ## Incremental Migration
 
-The incremental approach could be right for you if you find that you need to continue releasing new features while slowly migrating from AngularJS to Angular. Developers who are eager to begin using Angular, while still needing to maintain older AngularJS applications find that the incremental approach is more feasible. For large applications that would take years to rewrite, they depend on incremental migration techniques.
+Incremental migration allows AngularJS and Angular code to interoperate seamlessly. This means you don't have to do the upgrade work all at once, since there's a natural coexistence between the two frameworks during the transition period. This makes it possible to upgrade even large and complex applications without disrupting other business, because the work can be done collaboratively and spread over a period of time.
+
+The incremental approach could be right for you if you find that you need to continue releasing new features while slowly migrating from AngularJS to Angular. Developers who are eager to begin using Angular, while still needing to maintain older AngularJS applications find that the incremental approach is more feasible. For large applications that would take years to rewrite, they depend on incremental migration techniques. 
 
 While you can choose which migration path is best for your application and team, know that some paths are reliant on the use of other paths. For example, using a hybrid routing migration path is implemented in adjacent with ngUpgrade. Likewise, you can use code conversion tools to help prepare and execute ngUpgrade. 
 
 ### ngUpgrade
+The ngUpgrade library in Angular is a very useful tool for upgrading anything but the smallest of applications. With it you can mix and match AngularJS and Angular components in the same application and have them interoperate seamlessly.
+
+It is necessary to prepare and align AngularJS applications with Angular even before beginning the ngUpgrade process. These preparation steps are all about making the code more decoupled, more maintainable, and better aligned with modern development tools. 
 
 ### Code Conversion
 
