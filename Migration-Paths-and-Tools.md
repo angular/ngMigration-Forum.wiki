@@ -18,12 +18,10 @@ There are many ways to migrate from AngularJS to Angular and sometimes it can be
 
 ![diagram_ migration paths](https://user-images.githubusercontent.com/27384475/42666776-fa506da4-85fb-11e8-8b53-f2ba7c467a98.png)
 
-{@ rewrite}
 
 ## Rewrite From Scratch
 #### Awesome Tools
 
-{@ ngupgrade}
 
 ## ngUpgrade
 #### Awesome Tools
@@ -34,18 +32,13 @@ There are many ways to migrate from AngularJS to Angular and sometimes it can be
 * [ng-lift](https://github.com/urish/ng-lift) takes component, rename all the files according to the angular CLI guidelines and upgrade the templates!
 
 
-{@ elements}
-
 ## Angular Elements
 #### Awesome Tools
-
-{@ conv}
 
 ## Code Conversion
 #### Awesome Tools
 * [Angular Copilot's](https://angulardoc.github.io/#/products) free and paid software will convert your legacy app to an Angular app for you.
 
-{@ route}
 
 ### Routers
 ### Continue with your existing router
@@ -60,7 +53,6 @@ There are many ways to migrate from AngularJS to Angular and sometimes it can be
 ### Unified Router
 #### Awesome Tools
 
-{@ other}
 
 ## Other
 ### ng-metadata
