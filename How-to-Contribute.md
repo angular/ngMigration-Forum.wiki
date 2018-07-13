@@ -1,7 +1,7 @@
 We would love for you to contribute to AngularJS/Angular upgrade project and help make it even better than it is today! As a contributor, here are the guidelines we would like you to follow:
 
  - [Code of Conduct](#code-of-conduct)
- - [Q&A](#)
+ - [Q&A](#qa)
  - [Adding Documentation](#docs)
  - [Terminology](#terms)
 
@@ -23,7 +23,7 @@ If you are subject to or witness unacceptable behavior, or have any other concer
 ## Q&A
 Here is where you can finally ask all those nitty gritty or general upgrade questions and have experts respond. The issues tab will be our questions and answers section. Any closed issue means we have concluded a good answer and any open means they still need an answer.
 
-## Submitting an Issue
+### Submitting an Issue
 Before you submit an issue, please search the issue tracker, an issue for your problem could already exist.
 
 We want to understand all the issues and often need code to understand your problem. In order to demonstrate your problem, we will systematically ask you to provide a minimal reproduction scenario using http://plnkr.co. Having a live, reproducible scenario gives us a wealth of important information without going back & forth to you with additional questions like:
