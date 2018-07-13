@@ -26,17 +26,21 @@ The incremental approach could be right for you if you find that you need to con
 While you can choose which migration path is best for your application and team, know that some paths are reliant on the use of other paths. For example, using a hybrid routing migration path is implemented in adjacent with ngUpgrade. Likewise, you can use code conversion tools to help prepare and execute ngUpgrade. 
 
 ### ngUpgrade
+
 The ngUpgrade library in Angular is a very useful tool for upgrading anything but the smallest of applications. With it you can mix and match AngularJS and Angular components in the same application and have them interoperate seamlessly.
 
 It is necessary to prepare and align AngularJS applications with Angular even before beginning the ngUpgrade process. These preparation steps are all about making the code more decoupled, more maintainable, and better aligned with modern development tools. 
 
-### Code Conversion
-
-* [Angular Copilot's](https://angulardoc.github.io/#/products) free and paid software will convert your legacy app to an Angular app for you.
-
 ### Angular Elements
 
 ### Hybrid Routing
+
+### Code Conversion
+
+You can use code converters to help with the incremental migration process. Though this technology is relatively new, automation can speed up the upgrading process and identify bugs. Check out these tools for code conversion:
+* [Angular Copilot's](https://angulardoc.github.io/#/products) free version or premium software will convert your legacy app to an Angular app for you.
+* [TypeWiz](https://github.com/urish/typewiz) to help convert your JavaScript code to Typescript by automatically including types where needed.
+* [ng-lift](https://github.com/urish/ng-lift) takes component, rename all the files according to the angular CLI guidelines and upgrade the templates!
 
 ## Rewriting From Scratch
 
