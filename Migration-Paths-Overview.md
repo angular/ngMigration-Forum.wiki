@@ -5,7 +5,30 @@ There are many ways to migrate from AngularJS to Angular and sometimes it can be
 **Example**
      * [Angular.io](https://angular.io/) is an open source guide to the Angular framework. It provides documentation, resources, a blog, and more supported by Google. Helpful to any web developer building a large or small Angular application. 
 
- - [Migration Map](#migration-map)
+## Migration Map
+
+![diagram_ migration paths](https://user-images.githubusercontent.com/27384475/42666776-fa506da4-85fb-11e8-8b53-f2ba7c467a98.png)
+
+## Paths Overview
+
+There are several ways to migrate from AngularJS to Angular, whether it is incrementally upgrading, incrementally downgrading, or rewriting from scratch. Incrementally upgrading involves ngUpgrade, hybrid routing, and code conversion. Incrementally downgrading includes angular elements and hybrid routing. 
+
+Here is a quick overview of each migrating path to help you decide what is right for you. To learn more about each individual migration path, visit their page provided in the links below. 
+
+### Incremental 
+The incremental approach could be right for you if you find that you need to continue releasing new features while slowly migrating from AngularJS to Angular. Developers who are eager to begin using Angular, while still needing to maintain older AngularJS applications find that the incremental approach is more feasible. For large applications that would take years to rewrite depend on incremental migration techniques to maintain update code. 
+
+If you find yourself falling into one of the above scenarios or are just interested in learning about incremental migration 
+
+#### Incremental Upgrading
+
+
+#### Incremental Downgrading
+
+
+### Rewriting From Scratch
+
+
  - [ngUpgrade](#ngupgrade)
  - [Rewrite From Scratch](#rewrite-from-scratch)
  - [Angular Elements](#angular-elements)
@@ -13,10 +36,6 @@ There are many ways to migrate from AngularJS to Angular and sometimes it can be
  - [Code Conversion](#code-conversion)
  - [Other](#other) 
 
-
-## Migration Map
-
-![diagram_ migration paths](https://user-images.githubusercontent.com/27384475/42666776-fa506da4-85fb-11e8-8b53-f2ba7c467a98.png)
 
 ## ngUpgrade
 #### Awesome Tools
