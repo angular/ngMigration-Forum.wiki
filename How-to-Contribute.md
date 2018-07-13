@@ -6,17 +6,12 @@ We would love for you to contribute to AngularJS/Angular upgrade project and hel
  - [Adding Documentation](#docs)
  - [Terminology](#terms)
 
-{@ code-of-conduct}
-
 ## Code of Conduct
 Help us keep Angular open and inclusive. Please read and follow our [Code of Conduct][coc].
 
-{@ question}
 
 ## Questions and Answers
 Here is where you can finally ask all those nitty gritty or general upgrade questions and have experts respond. The issues tab will be our questions and answers section. Any closed issue means we have concluded a good answer and any open means they still need an answer.
-
-{@ submit-issue}
 
 ## Submitting an Issue
 Before you submit an issue, please search the issue tracker, an issue for your problem could already exist.
@@ -33,18 +28,14 @@ We will be insisting on a minimal reproduce scenario in order to save maintainer
 
 You can file new issues by filling out our [new issue form](https://github.com/ellamaolson/BetaForum/issues/new).
 
-{@ docs}
-
 ## Adding Documentation
 This Wiki tab is where all documentation on upgrading, migration paths, available tools, and examples will live. Please follow the documentation guidelines below.
 
 Since this is an opensource forum, it is up to you to add new features, tools, or documentation. We request that you follow our guidelines when adding new features and removing existing features. Please refer to the [terminology]() and [reasons for removing]() pages when adding or removing documents.
 
-{@ terms}
 
 ## Terminology
 Please do not vere from the standard terminologies used in this document. To provide a clear standard for how to refer to certain terms, please refer to the [terminology]() page. Most common terms used are:
 - Angular: meaning for what is also known as ng2, Angular 2+, Angular 2, Angular 4, Angular 5, Angular 6.
 - AngularJS: meaning for what is also kown as ng1, Angular 1.
 
-[code-of-conduct]: https://github.com/BetaForum/CODE_OF_CONDUCT.md
