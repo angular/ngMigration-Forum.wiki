@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/ellamaolson/BetaForum/wiki)
 * [Why Upgrade?](https://github.com/ellamaolson/BetaForum/wiki/Why-Upgrade%3F)
-* [Migration Paths and Tools](https://github.com/ellamaolson/BetaForum/wiki/Migration-Paths-and-Tools)
+* [Migration Paths Overview](https://github.com/ellamaolson/ngMigration-Forum/wiki/Migration-Paths-Overview)
 * [ngUpgrade](https://github.com/ellamaolson/ngMigration-Forum/wiki/ngUpgrade)
 * [Hybrid Routing](https://github.com/ellamaolson/ngMigration-Forum/wiki/Hybrid-Routing)
 * [Angular Elements](https://github.com/ellamaolson/ngMigration-Forum/wiki/Angular-Elements)
