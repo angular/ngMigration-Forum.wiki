@@ -4,5 +4,4 @@
 * [Why Upgrade?](https://github.com/ellamaolson/BetaForum/wiki/Why-Upgrade%3F)
 * [Migration Paths and Tools](https://github.com/ellamaolson/BetaForum/wiki/Migration-Paths-and-Tools)
 * [Helpful Articles, Talks, and Presentations](https://github.com/ellamaolson/BetaForum/wiki/Helpful-Articles,-Talks,-and-Presentations)
-* [Glossary](https://github.com/ellamaolson/BetaForum/wiki/Glossary)
 * [How to Contribute](https://github.com/ellamaolson/BetaForum/wiki/How-to-Contribute)
