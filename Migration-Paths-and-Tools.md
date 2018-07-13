@@ -7,16 +7,23 @@ case for the tool.
      * [Angular.io](https://angular.io/) is an open source guide to the Angular framework. It provides documentation, resources, a blog, and more supported by Google. Helpful to any web developer building a large or small application. 
 
  - [Migration Map](#map)
- - [Rewrite](#rewrite)
+ - [Rewrite From Scratch](#rewrite)
  - [ngUpgrade](#ngupgrade)
  - [Angular Elements](#elements)
  - [Code Conversion](#conv)
  - [Routers](#route)
  - [Other](#other)
 
-## <a name="map"></a> Migration Map
 
-## <a name="rewrite"></a> Rewrite
+{@ map}
+
+## Migration Map
+
+![diagram_ migration paths](https://user-images.githubusercontent.com/27384475/42666776-fa506da4-85fb-11e8-8b53-f2ba7c467a98.png)
+
+{@ rewrite}
+
+## Rewrite From Scratch
 #### Awesome Tools
 
 ## <a name="ngupgrade"></a> ngUpgrade
