@@ -20,7 +20,7 @@ If any member of the community violates this code of conduct, the maintainers of
 If you are subject to or witness unacceptable behavior, or have any other concerns, please email us at [conduct@angular.io](mailto:conduct@angular.io).
 
 
-## Questions and Answers
+## Q&A
 Here is where you can finally ask all those nitty gritty or general upgrade questions and have experts respond. The issues tab will be our questions and answers section. Any closed issue means we have concluded a good answer and any open means they still need an answer.
 
 ## Submitting an Issue
