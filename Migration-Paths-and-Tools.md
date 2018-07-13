@@ -18,7 +18,6 @@ There are many ways to migrate from AngularJS to Angular and sometimes it can be
 
 ![diagram_ migration paths](https://user-images.githubusercontent.com/27384475/42666776-fa506da4-85fb-11e8-8b53-f2ba7c467a98.png)
 
-
 ## ngUpgrade
 #### Awesome Tools
 * [ngUpgrade](https://angular.io/guide/upgrade#upgrading-from-angularjs-to-angular) documentation will guide you on how to use this migration path. 
