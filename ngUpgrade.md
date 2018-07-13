@@ -36,7 +36,7 @@ To lear more about ngUpgrade and the necessary preparation steps, please
 visit [ngUpgrade](https://angular.io/guide/upgrade#upgrading-from-angularjs-to-angular).
 
 ## Awesome Tools
-* Sam Julien's step-by-step video [tutorials](https://scotch.io/tutorials/get-started-with-ngupgrade-going-from-angularjs-to-angular) on how to prepare and go through ngUpgrade.
+* Sam Julien's [step-by-step video tutorials](https://scotch.io/tutorials/get-started-with-ngupgrade-going-from-angularjs-to-angular) on how to prepare and go through ngUpgrade.
     * [Here](https://gallery.mailchimp.com/9556ec987f9b89587e7f69706/files/058d5082-e859-41dc-8161-d8ba6723c628/UpgradeRoadmapChecklist.pdf) is what he recommends you should do to prepare for ngUpgrade.
 * [TypeWiz](https://github.com/urish/typewiz) to help convert your JavaScript code to Typescript by automatically including types where needed.
 * [ng-lift](https://github.com/urish/ng-lift) takes component, rename all the files according to the angular CLI guidelines and upgrade the templates!
