@@ -46,6 +46,11 @@ Since this is an opensource forum, it is up to you to add new features, tools, o
 
 ## Terminology
 Please do not vere from the standard terminologies used in this document. To provide a clear standard for how to refer to certain terms, please refer to the [terminology]() page. Most common terms used are:
-- Angular: meaning for what is also known as ng2, Angular 2+, Angular 2, Angular 4, Angular 5, Angular 6.
-- AngularJS: meaning for what is also kown as ng1, Angular 1.
+
+<div class="alert is-helpful">
+
+  _Angular_ is the name for the Angular of today and tomorrow.<br />
+  _AngularJS_ is the name for all 1.x versions of Angular.
+
+</div>
 
