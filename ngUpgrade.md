@@ -30,13 +30,6 @@ about making the code more decoupled, more maintainable, and better aligned
 with modern development tools. That means in addition to making the ngUpgrade 
 easier, you will also improve the existing AngularJS applications.
 
-One of the keys to a successful upgrade is to do it incrementally,
-by running the two frameworks side by side in the same application, and
-porting AngularJS components to Angular one by one. This makes it possible
-to upgrade even large and complex applications without disrupting other
-business, because the work can be done collaboratively and spread over
-a period of time. 
-
 To lear more about ngUpgrade and the necessary preparation steps, please 
 visit [ngUpgrade](https://angular.io/guide/upgrade#upgrading-from-angularjs-to-angular).
 
