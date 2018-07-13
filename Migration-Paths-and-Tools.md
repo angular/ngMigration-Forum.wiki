@@ -7,9 +7,9 @@ There are many ways to migrate from AngularJS to Angular and sometimes it can be
 
  - [Migration Map](#migration-map)
  - [ngUpgrade](#ngupgrade)
- - [Rewrite From Scratch](#rewrite)
- - [Angular Elements](#elements)
- - [Routers](#route)
+ - [Rewrite From Scratch](#rewrite-from-scratch)
+ - [Angular Elements](#angular-elements)
+ - [Hybrid Routing](#routers)
  - [Code Conversion](#conv)
  - [Other](#other)
 
@@ -36,17 +36,7 @@ There are many ways to migrate from AngularJS to Angular and sometimes it can be
 #### Awesome Tools
 
 
-### Routers
-### Continue with your existing router
-#### Awesome Tools
-
-### UI Router Hybrid
-#### Awesome Tools
-
-### Angular Router Hybrid
-#### Awesome Tools
-
-### Unified Router
+## Hybrid Routing
 #### Awesome Tools
 
 
