@@ -39,7 +39,7 @@ a period of time.
 
 There are six key steps for preparing your app for ngUpgrade from AngularJS to Angular that fall under three categories. 
 
-[Follow the AngularJS Style Guide](#follow-the-angular-styleguide)
+[Follow the AngularJS Style Guide](#follow-the-angularjs-style-guide)
 
 1. [Rule of 1](#rule-of-1)
 2. [Feature-By-Feature](#feature-by-feature)
