@@ -1,8 +1,7 @@
 We would love for you to contribute to AngularJS/Angular upgrade project and help make it even better than it is today! As a contributor, here are the guidelines we would like you to follow:
 
  - [Code of Conduct](#code-of-conduct)
- - [Questions and Answers](#question)
-    - [Submitting Issues](#submit-issue)
+ - [Q&A](#)
  - [Adding Documentation](#docs)
  - [Terminology](#terms)
 
