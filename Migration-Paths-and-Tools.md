@@ -6,21 +6,17 @@ There are many ways to migrate from AngularJS to Angular and sometimes it can be
      * [Angular.io](https://angular.io/) is an open source guide to the Angular framework. It provides documentation, resources, a blog, and more supported by Google. Helpful to any web developer building a large or small Angular application. 
 
  - [Migration Map](#migration-map)
- - [Rewrite From Scratch](#rewrite)
  - [ngUpgrade](#ngupgrade)
+ - [Rewrite From Scratch](#rewrite)
  - [Angular Elements](#elements)
- - [Code Conversion](#conv)
  - [Routers](#route)
+ - [Code Conversion](#conv)
  - [Other](#other)
 
 
 ## Migration Map
 
 ![diagram_ migration paths](https://user-images.githubusercontent.com/27384475/42666776-fa506da4-85fb-11e8-8b53-f2ba7c467a98.png)
-
-
-## Rewrite From Scratch
-#### Awesome Tools
 
 
 ## ngUpgrade
@@ -32,12 +28,12 @@ There are many ways to migrate from AngularJS to Angular and sometimes it can be
 * [ng-lift](https://github.com/urish/ng-lift) takes component, rename all the files according to the angular CLI guidelines and upgrade the templates!
 
 
-## Angular Elements
+## Rewrite From Scratch
 #### Awesome Tools
 
-## Code Conversion
+
+## Angular Elements
 #### Awesome Tools
-* [Angular Copilot's](https://angulardoc.github.io/#/products) free and paid software will convert your legacy app to an Angular app for you.
 
 
 ### Routers
@@ -52,6 +48,11 @@ There are many ways to migrate from AngularJS to Angular and sometimes it can be
 
 ### Unified Router
 #### Awesome Tools
+
+
+## Code Conversion
+#### Awesome Tools
+* [Angular Copilot's](https://angulardoc.github.io/#/products) free and paid software will convert your legacy app to an Angular app for you.
 
 
 ## Other
