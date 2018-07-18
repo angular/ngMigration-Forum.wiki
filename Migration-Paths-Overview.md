@@ -25,6 +25,10 @@ The incremental approach could be right for you if you find that you need to con
 
 While you can choose which migration path is best for your application and team, know that some paths are reliant on the use of other paths. For example, using a hybrid routing migration path is implemented in adjacent with ngUpgrade. Likewise, you can use code conversion tools to help prepare and execute ngUpgrade. 
 
+#### Nrwl
+
+Angular consulting from engineers who helped build Angular. We use our deep knowledge of the framework to help enterprise teams tackle tough architectural and AngularJS upgrade challenges at scale, and support them as they take their applications to production. Visit us at [nrwl.io](https://nrwl.io/) to see how we can help your team be successful with Angular.
+
 ### ngUpgrade
 
 The ngUpgrade library in Angular is a very useful tool for upgrading anything but the smallest of applications. With it you can mix and match AngularJS and Angular components in the same application and have them interoperate seamlessly.
