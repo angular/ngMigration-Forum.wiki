@@ -1,15 +1,23 @@
 Often times, engineers understand the technical benefits of using updated technology, but struggle to explain the business benefits. This is the how-to-guide on selling Angular to your boss and coworkers, so that you can walk away feeling confident in your decision to upgrade to Angular. This guide will cover some of the major changes that occurred between AngularJS and Angular, the benefits of switching, and how simple it is to use Angular.
 
-## Brief History
+## Why Angular Was Created
+
 Though AngularJS was once a super power for web development, it no longer stands in comparison with the strength and reliability of Angular. Angular was created for three key reasons - scalability, runtime performance, and modernizing with the web. When AngularJS applications began to scale to become large applications, the small cracks that were only minor annoyances became full-blown problems. Likewise, the runtime performance began to diminish and new cracks that could hinder the integrity of your code began to form. 
 
 At the same time, the web dramatically changed with new JavaScript tools being introduced like classes, decorators, es2015, TypeScript, and server-side rendering. AngularJS was no longer compatible with the modern web and needed a dramatic improvement. This is where Angular was introduced as the new improved version of AngularJS. 
 
 ## Major Changes 
 
+* Dropped 50+ directives from AngularJS and standardized the use of them in Angular
+* Shifted to component model
+* Implement tree structure to maintain a single pass of change detection to improve scalability
+* Improved the compiler through enhanced error reporting, processing to find bugs at build time instead of runtime, and ahead-of-time (AOT) compilation
+* Virtual Machine (VM) optimized JavaScript
+* Added types using TypeScript to reduce errors
 
 ## Benefits of Using Angular
 
+Angular is simpler, faster, built on the modern web, integrate with a set of tools, capable of take your code to more places. 
 Develop Across All Platforms
 * Learn one way to build applications with Angular and reuse your code and abilities to build apps for any deployment target. 
 
@@ -22,9 +30,4 @@ Incredible Tooling
 Loved By Millions
 * From prototype through global deployment, Angular delivers the productivity and scalable infrastructure that supports Google's largest applications.
 
-## How to Sell Upgrading
-Worried that you can't sell your boss or coworkers on putting in the time and resources to upgrade? You know that Angular is awesome, but don't know how to tell everyone else that? You have come to the right place then. 
-
-Here are some reasons to upgrade:
-1. AngularJS is now in Longer Term Support, meaning that no new features will be released, but  major bugs will continue to be fixed. 
-2. Can build web applications
+***As of July 1, 2018, AngularJS is in Longer Term Support, meaning that no new features will be released, but  major bugs will continue to be fixed.***
