@@ -11,8 +11,8 @@ At the same time, the web dramatically changed with new JavaScript tools being i
 * Dropped 50+ directives from AngularJS and standardized the use of them in Angular
 * Shifted to component model
 * Implement tree structure to maintain a single pass of change detection to improve scalability
-* Improved the compiler through enhanced error reporting, processing to find bugs at build time instead of runtime, and ahead-of-time (AOT) compilation
-* Virtual Machine (VM) optimized JavaScript
+* Improved the compiler through enhanced error reporting, processing to find bugs at build time instead of runtime, and ahead-of-time compilation
+* Virtual machine optimized JavaScript
 * Added types using TypeScript to reduce errors
 
 ## Benefits of Using Angular
@@ -30,4 +30,4 @@ Incredible Tooling
 Loved By Millions
 * From prototype through global deployment, Angular delivers the productivity and scalable infrastructure that supports Google's largest applications.
 
-***As of July 1, 2018, AngularJS is in Longer Term Support, meaning that no new features will be released, but  major bugs will continue to be fixed.***
+**As of July 1, 2018, AngularJS is in Longer Term Support, meaning that no new features will be released, but  major bugs will continue to be fixed.**
