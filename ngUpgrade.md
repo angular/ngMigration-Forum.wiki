@@ -42,3 +42,9 @@ visit [ngUpgrade](https://angular.io/guide/upgrade#upgrading-from-angularjs-to-a
 
 ## Testing with ngUpgrade
 Testing is a valuable safety measure when ensuring that the application does not break during the upgrade. E2E tests and Unit tests can be useful for this purpose. To learn more about the E2E and Unit tests, visit angular's [upgrading tests section](https://angular.io/guide/upgrade#appendix-upgrading-phonecat-tests).
+
+If you run into some difficulties testing with ngUpgrade, visit some of the following github issues and example applications below: 
+
+* [Broken protractor tests](https://github.com/angular/protractor/issues/4290)
+* [Angular hybrid example application](https://github.com/mattwilson1024/angular-hybrid)
+* [AngularJS unit tests fail with downgraded Angular components](https://github.com/angular/angular/issues/14263)
