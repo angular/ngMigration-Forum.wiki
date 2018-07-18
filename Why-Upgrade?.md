@@ -1,6 +1,15 @@
-If you are one of those engineers who believes they have hit the gold mine with Angular and desperately want your team to upgrade from AngularJS, then you are in the right place. Here is the how-to guide on selling Angular and understanding why Angular is the right tool for you. This guide will cover some of the major changes that occurred between AngularJS and Angular, the benefits of switching, and how simple it is to use Angular.
+Often times, engineers understand the technical benefits of using updated technology, but struggle to explain the business benefits. This is the how-to-guide on selling Angular to your boss and coworkers, so that you can walk away feeling confident in your decision to upgrade to Angular. This guide will cover some of the major changes that occurred between AngularJS and Angular, the benefits of switching, and how simple it is to use Angular.
+
+## Brief History
+Though AngularJS was once a super power for web development, it no longer stands in comparison with the strength and reliability of Angular. Angular was created for three key reasons - scalability, runtime performance, and modernizing with the web. When AngularJS applications began to scale to become large applications, the small cracks that were only minor annoyances became full-blown problems. Likewise, the runtime performance began to diminish and new cracks that could hinder the integrity of your code began to form. 
+
+At the same time, the web dramatically changed with new JavaScript tools being introduced like classes, decorators, es2015, TypeScript, and server-side rendering. AngularJS was no longer compatible with the modern web and needed a dramatic improvement. This is where Angular was introduced as the new improved version of AngularJS. 
+
+## Major Changes 
+
 
 ## Benefits of Using Angular
+
 Develop Across All Platforms
 * Learn one way to build applications with Angular and reuse your code and abilities to build apps for any deployment target. 
 
