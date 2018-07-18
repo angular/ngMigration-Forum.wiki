@@ -17,7 +17,11 @@ At the same time, the web dramatically changed with new JavaScript tools being i
 
 ## Benefits of Using Angular
 
-Angular is simpler, faster, built on the modern web, integrate with a set of tools, capable of take your code to more places. 
+Angular is simpler, faster, and built on the modern web.
+
+Angular as a Platform
+* Angular shifted from just a framework to a support platform that owns more fo the developer experience. We want to help you at every stage of building an application with an integrated set of tools and guidance capable of taking your code to more places. 
+
 Develop Across All Platforms
 * Learn one way to build applications with Angular and reuse your code and abilities to build apps for any deployment target. 
 
