@@ -34,12 +34,6 @@ easier, you will also improve the existing AngularJS applications.
 To lear more about ngUpgrade and the necessary preparation steps, please 
 visit [ngUpgrade](https://angular.io/guide/upgrade#upgrading-from-angularjs-to-angular).
 
-## Awesome Tools
-* Sam Julien's [step-by-step video tutorials](https://scotch.io/tutorials/get-started-with-ngupgrade-going-from-angularjs-to-angular) on how to prepare and go through ngUpgrade.
-    * [Here](https://gallery.mailchimp.com/9556ec987f9b89587e7f69706/files/058d5082-e859-41dc-8161-d8ba6723c628/UpgradeRoadmapChecklist.pdf) is what he recommends you should do to prepare for ngUpgrade.
-* [TypeWiz](https://github.com/urish/typewiz) to help convert your JavaScript code to Typescript by automatically including types where needed.
-* [ng-lift](https://github.com/urish/ng-lift) takes component, rename all the files according to the angular CLI guidelines and upgrade the templates!
-
 ## Testing with ngUpgrade
 Testing is a valuable safety measure when ensuring that the application does not break during the upgrade. E2E tests and Unit tests can be useful for this purpose. To learn more about the E2E and Unit tests, visit angular's [upgrading tests section](https://angular.io/guide/upgrade#appendix-upgrading-phonecat-tests).
 
@@ -48,3 +42,19 @@ If you run into some difficulties testing with ngUpgrade, visit some of the foll
 * [Broken protractor tests](https://github.com/angular/protractor/issues/4290)
 * [Angular hybrid example application](https://github.com/mattwilson1024/angular-hybrid)
 * [AngularJS unit tests fail with downgraded Angular components](https://github.com/angular/angular/issues/14263)
+
+## Awesome Tools
+
+#### Sam Julien's Videos
+
+Sam Julien's [step-by-step video tutorials](https://scotch.io/tutorials/get-started-with-ngupgrade-going-from-angularjs-to-angular) on how to prepare and go through ngUpgrade.[Here](https://gallery.mailchimp.com/9556ec987f9b89587e7f69706/files/058d5082-e859-41dc-8161-d8ba6723c628/UpgradeRoadmapChecklist.pdf) is what he recommends you should do to prepare for ngUpgrade.
+
+#### Nrwl
+
+is Angular consulting from engineers who helped build Angular. We use our deep knowledge of the framework to help enterprise teams tackle tough architectural and AngularJS upgrade challenges at scale, and support them as they take their applications to production. Visit us at [nrwl.io](https://nrwl.io/) to see how we can help your team be successful with Angular.
+
+#### TypeWiz
+[TypeWiz](https://github.com/urish/typewiz) to help convert your JavaScript code to Typescript by automatically including types where needed.
+
+#### ng-lift
+[ng-lift](https://github.com/urish/ng-lift) takes component, rename all the files according to the angular CLI guidelines and upgrade the templates!
