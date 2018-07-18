@@ -14,6 +14,7 @@ At the same time, the web dramatically changed with new JavaScript tools being i
 * Improved the compiler through enhanced error reporting, processing to find bugs at build time instead of runtime, and ahead-of-time compilation
 * Virtual machine optimized JavaScript
 * Added types using TypeScript to reduce errors
+* Server-side rendering, native script, PWA
 
 ## Benefits of Using Angular
 
