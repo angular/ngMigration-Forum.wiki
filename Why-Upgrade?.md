@@ -20,7 +20,7 @@ At the same time, the web dramatically changed with new JavaScript tools being i
 Angular is simpler, faster, and built on the modern web.
 
 Angular as a Platform
-* Angular shifted from just a framework to a support platform that owns more fo the developer experience. We want to help you at every stage of building an application with an integrated set of tools and guidance capable of taking your code to more places. 
+* Angular as a platform provides more than just a framework, it owns more of the developer experience. We want to help you at every stage of building an application with an integrated set of tools and guidance capable of taking your code to more places. 
 
 Develop Across All Platforms
 * Learn one way to build applications with Angular and reuse your code and abilities to build apps for any deployment target. 
