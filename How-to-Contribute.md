@@ -53,4 +53,3 @@ Please do not vere from the standard terminologies used in this document. To pro
   _AngularJS_ is the name for all 1.x versions of Angular.
 
 </div>
-
