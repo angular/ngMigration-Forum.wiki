@@ -47,7 +47,7 @@ If you run into some difficulties testing with ngUpgrade, visit some of the foll
 
 #### Sam Julien's Videos
 
-Sam Julien's [step-by-step video tutorials](https://scotch.io/tutorials/get-started-with-ngupgrade-going-from-angularjs-to-angular) on how to prepare and go through ngUpgrade.[Here](https://gallery.mailchimp.com/9556ec987f9b89587e7f69706/files/058d5082-e859-41dc-8161-d8ba6723c628/UpgradeRoadmapChecklist.pdf) is what he recommends you should do to prepare for ngUpgrade.
+Sam Julien has put together a comprehensive, step-by-step video course on ngUpgrade available at [UpgradingAngularJS.com](https://www.upgradingangularjs.com/). The course starts with an AngularJS 1.3 application and gradually walks you all the way through getting an application to best practices, moving to Webpack and TypeScript, and using ngUpgrade to migrate to Angular. Sam is also available for contracting and consulting.
 
 #### Nrwl
 
