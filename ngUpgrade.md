@@ -53,14 +53,6 @@ If you run into some difficulties testing with ngUpgrade, visit some of the foll
 
 ## Awesome Tools
 
-#### Upgrading AngularJS with Sam Julien
-
-Sam Julien has put together a comprehensive, step-by-step video course on ngUpgrade available at [UpgradingAngularJS.com](https://www.upgradingangularjs.com/). The course starts with an AngularJS 1.3 application and gradually walks you all the way through getting an application to best practices, moving to Webpack and TypeScript, and using ngUpgrade to migrate to Angular. Sam is also available for contracting and consulting.
-
-#### Nrwl
-
-Angular consulting from engineers who helped build Angular. We use our deep knowledge of the framework to help enterprise teams tackle tough architectural and AngularJS upgrade challenges at scale, and support them as they take their applications to production. Visit us at [nrwl.io](https://nrwl.io/) to see how we can help your team be successful with Angular.
-
 #### TypeWiz
 [TypeWiz](https://github.com/urish/typewiz) to help convert your JavaScript code to Typescript by automatically including types where needed.
 
