@@ -7,6 +7,6 @@
 * [Hybrid Routing](https://github.com/ellamaolson/ngMigration-Forum/wiki/Hybrid-Routing)
 * [Angular Elements](https://github.com/ellamaolson/ngMigration-Forum/wiki/Angular-Elements)
 * [Rewrite From Scratch](https://github.com/ellamaolson/ngMigration-Forum/wiki/Rewrite-From-Scratch)
-* [Helpful Articles, Talks, and Presentations](https://github.com/ellamaolson/BetaForum/wiki/Helpful-Articles,-Talks,-and-Presentations)
+* [Helpful Content](https://github.com/ellamaolson/ngMigration-Forum/wiki/Helpful-Content)
 * [Debunking Myths](https://github.com/ellamaolson/ngMigration-Forum/wiki/Debunking-Myths)
 * [How to Contribute](https://github.com/ellamaolson/BetaForum/wiki/How-to-Contribute)
