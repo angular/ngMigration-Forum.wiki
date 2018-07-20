@@ -42,7 +42,7 @@ It is necessary to prepare and align AngularJS applications with Angular even be
 ### Code Conversion
 
 You can use code converters to help with the incremental migration process. Though this technology is relatively new, automation can speed up the upgrading process and identify bugs. Check out these tools for code conversion:
-* [Angular Copilot's](https://angulardoc.github.io/#/products) free version or premium software will convert your legacy app to an Angular app for you.
+
 * [TypeWiz](https://github.com/urish/typewiz) to help convert your JavaScript code to Typescript by automatically including types where needed.
 * [ng-lift](https://github.com/urish/ng-lift) takes component, rename all the files according to the angular CLI guidelines and upgrade the templates!
 
