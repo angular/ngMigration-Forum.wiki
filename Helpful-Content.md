@@ -8,7 +8,7 @@ Here is where you can link your helpful article, talk, or presentation to share 
 
 ## Talks
 
-* [ngUpgrade release](https://www.youtube.com/watch?v=kWKiY8CWzbs) by Misko Hevery.
+* [ngUpgrade release](https://www.youtube.com/watch?v=kWKiY8CWzbs) at AngularMix in 2017 by Misko Hevery.
 
 * Hanyu Xiao, founder of AngularDoc, gave a wonderful talk at ng-conf 2018 on [streamlining the AngularJS to Angular migration using Angular Copilot](https://www.youtube.com/watch?time_continue=1&v=UkR78gNBKdc) code conversion tool.
 
