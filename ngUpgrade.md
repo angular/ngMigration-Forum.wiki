@@ -23,13 +23,13 @@ What happens on top of this is that components and services managed by one
 framework can interoperate with those from the other framework. This happens
 in three main areas: dependency injection, the DOM, and change detection.
 
-## Upgrade for Performace
+## Upgrade for Performance
 
-As described above, `ngUpgrade` by default ensures that the AngularJS and Angular parts of a hybrid app interoperate seemlessly. This requires minimal effort from the developer, but may also result in more change detection cycles than would normally happen in a pure AngularJS or Angular app (as each framework tries to notify the other framework of any changes that it might or might not be interested in).
+As described above, a main characteristic of `ngUpgrade` is ensuring that the AngularJS and Angular parts of a hybrid application interoperate seemlessly. This requires minimal effort from the developer, but may also result in more change detection cycles than would normally happen in a pure AngularJS or pure Angular application (as each framework tries to notify the other framework of any changes that it might or might not be interested in).
 
-This shouldn't have any noticeable impact for most application, but if an application is really large or runtime performance sensitive, `ngUpgrade` offers an alternative "mode", also called `ngUpgradeLite`, which improves the performance of hybrid apps, but puts more burden on the developer to propagate changes throughout the application.
+This shouldn't have any noticeable impact in most cases, but if an application is really large or runtime performance sensitive, `ngUpgrade` offers an alternative "mode" &mdash;often called `ngUpgradeLite`&mdash; which improves the performance of hybrid applications by putting more burden on the developer to propagate changes throughout the application. `ngUpgradeLite` still propagates changes in cases where it knows the other framework is probably interested (e.g. when a component's inputs change), but there will be cases where manual propagation is necessary.
 
-The main difference with `ngUpgradeLite` is the use of the `downgradeModule()` helper instead of the `UpgradeModule` class. For more info on how this affects change propagation and how to utilize `ngUpgradeLite` check out the [Upgrade for Performance](https://angular.io/guide/upgrade-performance) guide.
+The main difference with `ngUpgradeLite` is the use of the `downgradeModule()` helper instead of the `UpgradeModule` class. For more info on how to utilie `ngUpgradeLite` and how this affects hybrid application development check out the [Upgrade for Performance](https://angular.io/guide/upgrade-performance) guide.
 
 ## Preparation for ngUpgrade
 
