@@ -4,7 +4,7 @@ Here is where you can link your helpful article, talk, or presentation to share 
 
 * Hanyu Xiao, founder of AngularDoc, gave a wonderful talk at ng-conf 2018 on [streamlining the AngularJS to Angular migration using Angular Copilot](https://www.youtube.com/watch?time_continue=1&v=UkR78gNBKdc) code conversion tool.
 
-* David Owen from Thomson Reuters wrote a great article on his [hybrid approach to upgrading and the development on ng-rosetta]((https://blog.angular.io/an-upgrade-path-to-angular-at-thomson-reuters-9fc69b67c4b6).
+* David Owen from Thomson Reuters wrote a great article on his [hybrid approach to upgrading and the development on ng-rosetta](https://blog.angular.io/an-upgrade-path-to-angular-at-thomson-reuters-9fc69b67c4b6).
 
 * Sam Julien offers a helpful guide on [migrating AngularJS services to Angular using ngUpgrade](https://scotch.io/tutorials/migrate-your-angularjs-services-to-angular-with-ngupgrade).
 
