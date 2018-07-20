@@ -53,8 +53,15 @@ If you run into some difficulties testing with ngUpgrade, visit some of the foll
 
 ## Awesome Tools
 
-#### TypeWiz
-[TypeWiz](https://github.com/urish/typewiz) to help convert your JavaScript code to Typescript by automatically including types where needed.
+#### [TypeWiz](https://github.com/urish/typewiz)
 
-#### ng-lift
-[ng-lift](https://github.com/urish/ng-lift) takes component, rename all the files according to the angular CLI guidelines and upgrade the templates!
+TypeWiz to help convert your JavaScript code to Typescript by automatically including types where needed.
+
+#### [ng-lift](https://github.com/urish/ng-lift)
+
+ng-lift takes component, rename all the files according to the angular CLI guidelines and upgrade the templates!
+
+## Examples
+
+#### [Todo App](https://github.com/angular-upgrade-examples/todo-app/)
+This simple, component-based todo app starts out as an AngularJS app and is converted to a pure Angular app using the ngUpgrade library. Each commit is a step in the upgrade process.
