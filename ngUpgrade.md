@@ -30,7 +30,7 @@ about making the code more decoupled, more maintainable, and better aligned
 with modern development tools. That means in addition to making the ngUpgrade 
 easier, you will also improve the existing AngularJS applications.
 
-To lear more about ngUpgrade and the necessary preparation steps, please 
+To learn more about ngUpgrade and the necessary preparation steps, please 
 visit [ngUpgrade](https://angular.io/guide/upgrade#upgrading-from-angularjs-to-angular).
 
 ## Testing with ngUpgrade
