@@ -20,7 +20,7 @@ While you can choose which migration path is best for your application and team,
 
 The ngUpgrade library in Angular is a very useful tool for upgrading anything but the smallest of applications. With it you can mix and match AngularJS and Angular components in the same application and have them interoperate seamlessly.
 
-It is necessary to prepare and align AngularJS applications with Angular even before beginning the ngUpgrade process. These preparation steps are all about making the code more decoupled, more maintainable, and better aligned with modern development tools. 
+It is necessary to prepare and align AngularJS applications with Angular before beginning the ngUpgrade process. These preparation steps are all about making the code more decoupled, more maintainable, and better aligned with modern development tools. 
 
 ### Angular Elements
 
