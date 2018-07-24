@@ -45,7 +45,7 @@ Since this is an opensource forum, it is up to you to add new features, tools, o
 
 
 ## Terminology
-Please do not vere from the standard terminologies used in this document. To provide a clear standard for how to refer to certain terms, please refer to the [terminology]() page. Most common terms used are:
+Please do not vere from the standard terminologies used in this document. To provide a clear standard for how to refer to certain terms, use this guide.
 
 <div class="alert is-helpful">
 
