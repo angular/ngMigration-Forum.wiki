@@ -1,12 +1,3 @@
-The ngUpgrade library in Angular is a very useful tool for upgrading
-anything but the smallest of applications. With it you can mix and match
-AngularJS and Angular components in the same application and have them interoperate
-seamlessly. That means you don't have to do the upgrade work all at once,
-since there's a natural coexistence between the two frameworks during the
-transition period.
-
-Check out Sam Julien's helpful article on [Five Things I Wish I Had Known about ngUpgrade](http://onehungrymind.com/five-things-i-wish-i-had-known-about-ngupgrade/).
-
 ## How ngUpgrade Works
 
 One of the primary tools provided by ngUpgrade is called the `UpgradeModule`.
