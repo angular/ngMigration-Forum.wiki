@@ -1,0 +1,1 @@
+To get more help on your project, please see the [Helpful Content](https://github.com/ellamaolson/ngMigration-Forum/wiki/Helpful-Content) and [Consulting](https://github.com/ellamaolson/ngMigration-Forum/wiki/Consulting) sections or post your questions in the **Issues** tab.
