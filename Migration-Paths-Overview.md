@@ -24,6 +24,10 @@ Some applications will be easier to upgrade than others, and there are many ways
 
 ### Angular Elements
 
+Angular elements are Angular components packaged as custom elements, a web standard for defining new HTML elements in a framework-agnostic way. Transforming a component to a custom element provides an easy path to creating dynamic HTML content in your Angular app. You can use these to either create new features or replace old AngularJS components with Angular components. 
+
+With Angular elements, you can begin building your Angular app alongside downgrading Angular components into your existing AngularJS application. This incremental migration path offers easy transitioning between components through generic HTML elements. You will need to use ngUpgrade in conjunction with angular elements to upgrade services, providers, and dependency injection. 
+
 ### Hybrid Routing
 
 ### Code Conversion
