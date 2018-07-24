@@ -4,7 +4,7 @@
 
 ## Paths Overview
 
-There are several ways to migrate from AngularJS to Angular, whether it is incrementally upgrading, incrementally downgrading, or rewriting from scratch. Incrementally upgrading involves ngUpgrade, hybrid routing, and code conversion. Incrementally downgrading includes angular elements and hybrid routing. Keep in mind that you can use one or multiple of these migration paths for your application.
+There are several ways to migrate from AngularJS to Angular, whether it is through incremental migration or rewriting entirely from scratch. Incremental migration is used in ngUpgrade, hybrid routing, angular elements, code conversion, and partial rewriting of code. Rewriting from scratch means learning Angular and writing your AngularJS application anew in Angular. Keep in mind that you can use one or multiple of these migration paths for your application.
 
 Here is a quick overview of each migration path to help you decide what is right for you. To learn more about each individual migration path, visit their pages found in the sidebar.
 
@@ -18,9 +18,9 @@ While you can choose which migration path is best for your application and team,
 
 ### ngUpgrade
 
-The ngUpgrade library in Angular is a very useful tool for upgrading anything but the smallest of applications. With it you can mix and match AngularJS and Angular components in the same application and have them interoperate seamlessly.
+The ngUpgrade library in Angular is a very useful tool for upgrading anything but the smallest of applications. With it you can build a hybrid application where you can bootstrap your AngularJS application from an Angular application. This allows you to mix and match AngularJS and Angular components in the same application and have them interoperate seamlessly. 
 
-It is necessary to prepare and align AngularJS applications with Angular before beginning the ngUpgrade process. These preparation steps are all about making the code more decoupled, more maintainable, and better aligned with modern development tools. 
+Some applications will be easier to upgrade than others, and there are many ways to make it easier for yourself. It is necessary to prepare and align your AngularJS application with Angular even before beginning the upgrade process. These preparation steps are all about making the code more decoupled, more maintainable, and better aligned with modern development tools.
 
 ### Angular Elements
 
