@@ -1,14 +1,3 @@
-There are many ways to migrate from AngularJS to Angular and sometimes it can be challenging to know which path is right for you. Luckily, we have consolidated all the main paths we know of today for migrating and awesome tools to help you upgrade. Please update this list if you think we are missing an awesome tool needing to be shared with the upgrade community. When adding new tools to the list, please follow these simple guidelines.
-
-### Guidelines
-
-1. Include a link to the tool.
-2. A short (1-3) sentence description of what the tool does, who maintains it (open source or private), and use case for the tool.
-
-**Example**
-
-[Angular.io](https://angular.io/) is an open source guide to the Angular framework. It provides documentation, resources, a blog, and more supported by Google. Helpful to any web developer building a large or small Angular application. 
-
 ## Migration Map
 
 ![diagram_ migration paths](https://user-images.githubusercontent.com/27384475/42713232-8fdd0a1a-86a3-11e8-9e3e-58613230b759.png)
