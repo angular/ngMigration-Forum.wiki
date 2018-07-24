@@ -43,7 +43,10 @@ You can use code converters to help with the incremental migration process. Thou
 
 ## Rewriting From Scratch
 
-Though incremental migration can be great for large applications, smaller apps can find rewriting from scratch to be a simpler approach. Rewriting offers some unique benefits in that you can start new 
+Though incremental migration can be great for large applications, smaller apps can find rewriting from scratch to be a simpler approach. Rewriting offers some unique benefits in that you can choose to do things differently this time and implement better practices along the way. You can restructure your application, refactor until your heart's content, and throw away unnecessary code. You have the safety of knowing that Angular is a support platform where you can get help in any stage of your process because there is so much more content today about developing Angular applications than ever before.
+
+However, medium and large applications will have a difficulty with rewriting from scratch because they cannot spend years 
+
 
 ## Other
 
