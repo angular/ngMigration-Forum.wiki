@@ -8,6 +8,8 @@ Here is where you can link your helpful article, talk, or presentation to share 
 
 * Check out Sam Julien's helpful article on [Five Things I Wish I Had Known about ngUpgrade](http://onehungrymind.com/five-things-i-wish-i-had-known-about-ngupgrade/).
 
+* Find out more about what ngUpgrade actually is in [ngUpgrade In Depth](https://blog.nrwl.io/ngupgrade-in-depth-436a52298a00) article by Victor Savkin.
+
 ## Talks
 
 * Hanyu Xiao, founder of AngularDoc, gave a wonderful talk at ng-conf 2018 on [streamlining the AngularJS to Angular migration using Angular Copilot](https://www.youtube.com/watch?time_continue=1&v=UkR78gNBKdc) code conversion tool.
