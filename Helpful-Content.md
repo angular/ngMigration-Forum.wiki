@@ -10,6 +10,8 @@ Here is where you can link your helpful article, talk, or presentation to share 
 
 * Find out more about what ngUpgrade actually is in [ngUpgrade In Depth](https://blog.nrwl.io/ngupgrade-in-depth-436a52298a00) article by Victor Savkin.
 
+* Find out more about [Angular Copilot for AngularJS-to-Angular Migration](https://medium.com/angulardoc/angular-copilot-for-angularjs-to-angular-migration-270e78b9f241).
+
 ## Talks
 
 * Hanyu Xiao, founder of AngularDoc, gave a wonderful talk at ng-conf 2018 on [streamlining the AngularJS to Angular migration using Angular Copilot](https://www.youtube.com/watch?time_continue=1&v=UkR78gNBKdc) code conversion tool.
