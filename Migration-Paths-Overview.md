@@ -4,8 +4,10 @@ There are many ways to migrate from AngularJS to Angular and sometimes it can be
 
 1. Include a link to the tool.
 2. A short (1-3) sentence description of what the tool does, who maintains it (open source or private), and use case for the tool.
+
 **Example**
-     * [Angular.io](https://angular.io/) is an open source guide to the Angular framework. It provides documentation, resources, a blog, and more supported by Google. Helpful to any web developer building a large or small Angular application. 
+
+[Angular.io](https://angular.io/) is an open source guide to the Angular framework. It provides documentation, resources, a blog, and more supported by Google. Helpful to any web developer building a large or small Angular application. 
 
 ## Migration Map
 
