@@ -11,7 +11,7 @@ We encourage you to contribute to this forum if you have some helpful insights, 
 
 </div>
 
-If you would like to contribute an new tool, please follow these guidelines and refer to [How to Contribute]().
+If you would like to contribute an new tool, please follow these guidelines and refer to [How to Contribute](https://github.com/ellamaolson/ngMigration-Forum/wiki/How-to-Contribute).
 
 1. Include a link to the tool.
 2. A short (1-3) sentence description of what the tool does, who maintains it (open source or private), and use case for the tool.
