@@ -1,10 +1,10 @@
 ## How Hybrid Routing Works
 
 
-## Awesome Tools
-
-
 ## AngularJS + Angular Router
 
 
 ## UI Router
+
+
+## Awesome Tools
