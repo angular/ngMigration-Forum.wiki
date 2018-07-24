@@ -6,6 +6,8 @@ Here is where you can link your helpful article, talk, or presentation to share 
 
 * David Owen from Thomson Reuters wrote a great article on his [hybrid approach to upgrading and the development on ng-rosetta](https://blog.angular.io/an-upgrade-path-to-angular-at-thomson-reuters-9fc69b67c4b6).
 
+* Check out Sam Julien's helpful article on [Five Things I Wish I Had Known about ngUpgrade](http://onehungrymind.com/five-things-i-wish-i-had-known-about-ngupgrade/).
+
 ## Talks
 
 * Hanyu Xiao, founder of AngularDoc, gave a wonderful talk at ng-conf 2018 on [streamlining the AngularJS to Angular migration using Angular Copilot](https://www.youtube.com/watch?time_continue=1&v=UkR78gNBKdc) code conversion tool.
