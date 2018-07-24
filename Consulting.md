@@ -8,6 +8,6 @@ Angular consulting from engineers who helped build Angular. We use our deep know
 
 Sam Julien has put together a comprehensive, step-by-step video course on ngUpgrade available at [UpgradingAngularJS.com](https://www.upgradingangularjs.com/). The course starts with an AngularJS 1.3 application and gradually walks you all the way through getting an application to best practices, moving to Webpack and TypeScript, and using ngUpgrade to migrate to Angular. Sam is also available for contracting and consulting.
 
-### Angular Copilot
+### Angular Doc
 
-[Angular Copilot's](https://angulardoc.github.io/#/products) free version or premium software will convert your legacy app to an Angular app for you.
+AngularDoc product suite provides deep analysis of the AngularJS/Angular source code. Based on this semantic understanding of applications, it’s tools can automate many tasks including Angular project scaffolding and code generation. The desktop edition, Angular Copilot, has premium/paid features specifically for AngularJS migration available at [Angular Copilot's](https://angulardoc.github.io/#/products). 
