@@ -28,7 +28,11 @@ Angular elements are Angular components packaged as custom elements, a web stand
 
 With Angular elements, you can begin building your Angular app alongside downgrading Angular components into your existing AngularJS application. This incremental migration path offers easy transitioning between components through generic HTML elements. You will need to use ngUpgrade in conjunction with angular elements to upgrade services, providers, and dependency injection. 
 
-### Hybrid Routing
+### Routing
+
+When developing Angular applications, you have the opportunity to build single-page applications (SPAs) using a router. SPAs load a single HTML page and dynamically updates the page as the user interacts with it. This in turn means that when you are migrating to Angular, you have to also migrate your router. There are a couple approaches to migrating your router, one is through hybrid routing and the other is a direct change. 
+
+Hybrid routing means that you have both an AngularJS router and Angular router running at the same time on your application. This allows for an incremental migration through a hybrid application that hosts both frameworks at the same time, eventually leading to the final switch to your Angular router. The direct change approach means that you have two applications running at once, your AngularJS and Angular application and after upgrading all your AngularJS components to the Angular application, you switch to using the Angular router. This approach less commonly taken, though can be successful for smaller applications not needing a hybrid application. 
 
 ### Code Conversion
 
