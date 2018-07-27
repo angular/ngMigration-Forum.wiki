@@ -4,7 +4,7 @@
 * [Why Upgrade?](https://github.com/ellamaolson/BetaForum/wiki/Why-Upgrade%3F)
 * [Migration Paths Overview](https://github.com/ellamaolson/ngMigration-Forum/wiki/Migration-Paths-Overview)
 * [ngUpgrade](https://github.com/ellamaolson/ngMigration-Forum/wiki/ngUpgrade)
-* [Hybrid Routing](https://github.com/ellamaolson/ngMigration-Forum/wiki/Hybrid-Routing)
+* [Routing](https://github.com/ellamaolson/ngMigration-Forum/wiki/Routing)
 * [Angular Elements](https://github.com/ellamaolson/ngMigration-Forum/wiki/Angular-Elements)
 * [Rewrite From Scratch](https://github.com/ellamaolson/ngMigration-Forum/wiki/Rewrite-From-Scratch)
 * [Consulting](https://github.com/ellamaolson/ngMigration-Forum/wiki/Consulting)
