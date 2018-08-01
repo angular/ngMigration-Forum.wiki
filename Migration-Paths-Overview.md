@@ -40,10 +40,7 @@ In contrast, a direct change approach is when you switch your router to an Angul
 
 ### Code Conversion
 
-There are some available tools, tutorials, and consultants your can use to help convert your AngularJS code to Angular. Automation can help speed up the upgrading process and identify bugs in your codebase. To learn more about available code conversion resources, visit the [Helpful Content](https://github.com/ellamaolson/ngMigration-Forum/wiki/Helpful-Content) and [Consulting](https://github.com/ellamaolson/ngMigration-Forum/wiki/Consulting) pages. 
-
-* [TypeWiz](https://github.com/urish/typewiz) to help convert your JavaScript code to Typescript by automatically including types where needed.
-* [ng-lift](https://github.com/urish/ng-lift) takes component, rename all the files according to the angular CLI guidelines and upgrade the templates!
+There are some available tools, tutorials, and consultants your can use to help convert your AngularJS code to Angular. Automation can help speed up the upgrading process and identify bugs in your codebase. To learn more about available code conversion resources, visit the "Awesome Tools" sections of each in-depth migration page. Additionally, you can contact [consultants](https://github.com/ellamaolson/ngMigration-Forum/wiki/Consulting) to help upgrade your app for you. 
 
 ## Rewriting From Scratch
 
