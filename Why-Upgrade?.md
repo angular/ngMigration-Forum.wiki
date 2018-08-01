@@ -16,7 +16,7 @@ At the same time, the web dramatically changed with new JavaScript tools being i
 * Virtual machine optimized JavaScript
 * Added types using TypeScript to reduce errors
 * Server-side rendering, native script, PWA
-* Implement ES6 import statements to simply declarations of modules and directives
+* Use ES6 import statements to simply declarations of modules and directives
 
 ## Benefits of Using Angular
 
