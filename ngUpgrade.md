@@ -44,12 +44,13 @@ If you run into some difficulties testing with ngUpgrade, visit some of the foll
 
 ## Awesome Tools
 
-#### [TypeWiz](https://github.com/urish/typewiz)
+#### [Angular.io/guide/upgrade](https://angular.io/guide/upgrade) 
+The open source documentation provided by Angular on ngUpgrade. It provides necessary preparation steps, guidance for each section of ngUpgrade, an example application, and testing.
 
+#### [TypeWiz](https://github.com/urish/typewiz)
 TypeWiz to help convert your JavaScript code to Typescript by automatically including types where needed.
 
 #### [ng-lift](https://github.com/urish/ng-lift)
-
 ng-lift takes component, rename all the files according to the angular CLI guidelines and upgrade the templates!
 
 ## Examples
