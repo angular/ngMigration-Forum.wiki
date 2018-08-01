@@ -2,6 +2,8 @@ Here is where you can link your helpful article, talk, or presentation to share 
 
 ## Articles
 
+* [Taking the leap to go from AngularJS to Angular](https://www.uruit.com/blog/2017/07/04/angular-1-vs-2-migrate/) offers a great overview of why migrating to Angular is the right decision.  
+
 * Victor Savkin, cofounder of Nrwl, wrote a great article on [using ngUpgrade like a pro by lazy loading AngularJS applications](https://blog.nrwl.io/using-ngupgrade-like-a-pro-lazy-loading-angularjs-applications-469819f5c86).
 
 * David Owen from Thomson Reuters wrote a great article on his [hybrid approach to upgrading and the development on ng-rosetta](https://blog.angular.io/an-upgrade-path-to-angular-at-thomson-reuters-9fc69b67c4b6).
