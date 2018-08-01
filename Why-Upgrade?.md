@@ -8,17 +8,19 @@ At the same time, the web dramatically changed with new JavaScript tools being i
 
 ## Major Changes 
 
+* Faster time to market
 * Dropped 50+ directives from AngularJS and standardized the use of them in Angular
 * Shifted to component model
 * Implement tree structure to maintain a single pass of change detection to improve scalability
-* Improved the compiler through enhanced error reporting, processing to find bugs at build time instead of runtime, and ahead-of-time compilation
+* Reduced runtime errors through enhanced error reporting, processing to find bugs at build time instead of runtime, and ahead-of-time (AOT) compilation
 * Virtual machine optimized JavaScript
 * Added types using TypeScript to reduce errors
 * Server-side rendering, native script, PWA
+* Implement ES6 import statements to simply declarations of modules and directives
 
 ## Benefits of Using Angular
 
-Angular is simple, fast, and built on the modern web.
+Angular is simple, fast, and built on the modern web. 
 
 Angular as a Platform
 * Angular as a platform provides more than just a framework, it owns more of the developer experience. We want to help you at every stage of building an application with an integrated set of tools and guidance capable of taking your code to more places. 
