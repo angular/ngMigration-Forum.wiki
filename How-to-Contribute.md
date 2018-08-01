@@ -1,4 +1,4 @@
-We would love for you to contribute to AngularJS/Angular upgrade project and help make it even better than it is today! As a contributor, here are the guidelines we would like you to follow:
+We would love for you to contribute to the ngMigration Forum and help make it even better! As a contributor, here are the guidelines we would like you to follow:
 
  - [Code of Conduct](#code-of-conduct)
  - [Q&A](#qa)
