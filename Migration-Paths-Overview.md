@@ -4,17 +4,17 @@
 
 ## Paths Overview
 
-There are several ways to migrate from AngularJS to Angular, whether it is through incremental migration or rewriting entirely from scratch. Incremental migration is used in ngUpgrade, hybrid routing, angular elements, code conversion, and partial rewriting of code. Rewriting from scratch means learning Angular and writing your AngularJS application anew in Angular. Keep in mind that you can use one or multiple of these migration paths for your application.
+There are several ways to migrate from AngularJS to Angular, whether it is through ngUpgrade, angular elements, code conversion, partial or full rewriting, or hybrid routing. You can learn more about these various migration paths with this concise overview of all the potential migration paths. 
 
-Here is a quick overview of each migration path to help you decide what is right for you. To learn more about each individual migration path, visit their pages found in the sidebar.
+Most paths take an incremental approach to migrating, where you upgrade one section of your application at a time and maintain a hybrid application that contains AngularJS and Angular. This approach eventually leads to an complete Angular application, where you have replaced all your old AngularJS features and built new features in Angular. The other approach is to do a direct rewrite of your application to Angular which allows you to have a fresh start, refactor, and try new techniques. To understand which approach is right for you, read the below descriptions of each migration path and visit their in-depth pages found in the sidebar. 
 
 ## Incremental Migration
 
 Incremental migration allows AngularJS and Angular code to interoperate seamlessly. This means you don't have to do the upgrade work all at once, since there's a natural coexistence between the two frameworks during the transition period. This makes it possible to upgrade even large and complex applications without disrupting other business, because the work can be done collaboratively and spread over a period of time.
 
-The incremental approach could be right for you if you find that you need to continue releasing new features while slowly migrating from AngularJS to Angular. Developers who are eager to begin using Angular, while still needing to maintain older AngularJS applications find that the incremental approach is more feasible. For large applications that would take years to rewrite, they depend on incremental migration techniques. 
+The incremental approach could be right for you if you find that you need to continue releasing new features while slowly migrating from AngularJS to Angular. Developers who are eager to begin using Angular, but still have to maintain older AngularJS applications find that the incremental approach is more feasible. For large applications that would take years to rewrite, they depend on incremental migration techniques. 
 
-While you can choose which migration path is best for your application and team, know that some paths are reliant on the use of other paths. For example, using a hybrid routing migration path is implemented in adjacent with ngUpgrade. Likewise, you can use code conversion tools to help prepare and execute ngUpgrade. 
+While you can choose which migration path is best for your application and team, know that some paths are reliant on the use of other paths. For example, using a hybrid routing migration path is implemented in conjunction with ngUpgrade. Likewise, you can use code conversion tools to help prepare and execute ngUpgrade. 
 
 ### [ngUpgrade](https://github.com/ellamaolson/ngMigration-Forum/wiki/ngUpgrade)
 
@@ -26,17 +26,21 @@ Some applications will be easier to upgrade than others, and there are many ways
 
 Angular elements are Angular components packaged as custom elements, a web standard for defining new HTML elements in a framework-agnostic way. Transforming a component to a custom element provides an easy path to creating dynamic HTML content in your Angular app. You can use these to either create new features or replace old AngularJS components with Angular components. 
 
-With Angular elements, you can begin building your Angular app alongside downgrading Angular components into your existing AngularJS application. This incremental migration path offers easy transitioning between components through generic HTML elements. You will need to use ngUpgrade in conjunction with angular elements to upgrade services, providers, and dependency injection. 
+With Angular elements, you can begin building your Angular app alongside downgrading Angular components into your existing AngularJS application. This incremental migration path offers easy transitioning between components through generic HTML elements. 
+
+You will need to use ngUpgrade alongside angular elements to upgrade services, providers, and dependency injections. 
 
 ### Routing
 
 When developing Angular applications, you have the opportunity to build single-page applications (SPAs) using a router. SPAs load a single HTML page and dynamically updates the page as the user interacts with it. This in turn means that when you are migrating to Angular, you have to also migrate your router. There are a couple approaches to migrating your router, one is through hybrid routing and the other is a direct change. 
 
-Hybrid routing means that you have both an AngularJS router and Angular router running at the same time on your application. This allows for an incremental migration through a hybrid application that hosts both frameworks at the same time, eventually leading to the final switch to your Angular router. The direct change approach means that you have two applications running at once, your AngularJS and Angular application and after upgrading all your AngularJS components to the Angular application, you switch to using the Angular router. This approach less commonly taken, though can be successful for smaller applications not needing a hybrid application. 
+Hybrid routing is when you have both an AngularJS router and Angular router running at the same time on your application. This allows for an incremental migration through a hybrid application that hosts both frameworks at the same time, eventually leading to the final switch to your Angular router. Hybrid routing can be used when upgrading from the built-in AngularJS to Angular router or through the AngularJS ui-router to Angular ui-router. 
+
+In contrast, a direct change approach is when you switch your router to an Angular router as the last step after already having upgrade components and other contents of the application. Though this approach less commonly taken, it can be successful for smaller applications that are not as reliant on a hybrid state of their application. 
 
 ### Code Conversion
 
-You can use code converters to help with the incremental migration process. Though this technology is relatively new, automation can speed up the upgrading process and identify bugs. Check out these tools for code conversion:
+There are some available tools, tutorials, and consultants your can use to help convert your AngularJS code to Angular. Automation can help speed up the upgrading process and identify bugs in your codebase. To learn more about available code conversion resources, visit the [Helpful Content](https://github.com/ellamaolson/ngMigration-Forum/wiki/Helpful-Content) and [Consulting](https://github.com/ellamaolson/ngMigration-Forum/wiki/Consulting) pages. 
 
 * [TypeWiz](https://github.com/urish/typewiz) to help convert your JavaScript code to Typescript by automatically including types where needed.
 * [ng-lift](https://github.com/urish/ng-lift) takes component, rename all the files according to the angular CLI guidelines and upgrade the templates!
