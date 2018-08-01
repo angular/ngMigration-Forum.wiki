@@ -1,4 +1,4 @@
-## Migrating Routers
+## Hybrid Routing vs Direct Change 
 
 If you are using a router for your AngularJS application, then you will need to migrate to an Angular router. The two ways of migrating routers are to have either both routers present as in a hybrid routing approach or to directly switch routers. If you are incrementally migrating your application, a hybrid routing approach may be the only possible solution in order to support your existing AngularJS application and your new Angular parts. If you are rewriting from scratch, than a direct transition to the Angular router is the right approach for you. 
 
