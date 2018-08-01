@@ -1,6 +1,3 @@
-## How Angular Works
-
-
 ## Beginner's Guides to Angular
 The basic steps we recommend to learning Angular are: 
 1. Learn the structure of Angular and how it manipulates static DOM to be dynamic.
