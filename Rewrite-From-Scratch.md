@@ -1,3 +1,18 @@
+## Differences between AngularJS and Angular
+
+When choosing to rewrite your application in Angular, you may be asking yourself what the key differences are between the frameworks and what you will need to learn. To clarify any confusion between the two, we refer to: 
+
+<div class="alert is-helpful">
+
+  _Angular_ is the name for the Angular of today and tomorrow.<br />
+  _AngularJS_ is the name for all 1.x versions of Angular.
+
+</div>
+
+Some of the main differences between the frameworks are the language shift to TypeScript and the component-based architecture. Angular runs on TypeScipt, a superset of ES6, whereas AngularJS runs on JavaScript. This shift occurred to emplace a stricter structure on the framework to help reduce runtime errors by catching bugs before transpiling. Likewise, the framework was moved to a component-based architecture to simplify and standardize how people use Angular. 
+
+With these and several other changes, Angular provides faster runtime performance, has fewer runtime errors, and is simpler to understand and maintain.
+
 ## Beginner's Guides to Angular
 The basic steps we recommend to learning Angular are: 
 1. Learn the structure of Angular and how it manipulates static DOM to be dynamic.
