@@ -19,5 +19,3 @@ Additionally, you can learn more about the built-in angular router at [angular.i
 Your app will be hosted by AngularJS while you incrementally upgrade it to Angular. With @uirouter/angular-hybrid you can use either an Angular component or an AngularJS component/template as the view in a state definition. To learn more about using the UI-router Angular hybrid approach, visit [UI-Router angular-hybrid](https://github.com/ui-router/angular-hybrid).
 
 Additionally, you can learn more about the UI-router at [ui-router])https://ui-router.github.io/).
-
-## Awesome Tools
