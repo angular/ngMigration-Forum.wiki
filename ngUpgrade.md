@@ -59,3 +59,6 @@ This simple, component-based todo app starts out as an AngularJS app and is conv
 
 #### [Phonecat ngUpgrade Example](https://angular.io/guide/upgrade#phonecat-upgrade-tutorial) 
 The provided example in the angular.io docs to help exemplify the ngUgprading steps. 
+
+#### [ng-rosetta project](https://github.com/thomsonreuters/FEF/tree/master/ng-rosetta) 
+A series of projects to demonstrate the various changes required to evolve an AngularJS application to Angular.
