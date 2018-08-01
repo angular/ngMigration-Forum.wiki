@@ -12,6 +12,8 @@ Here is where you can link your helpful article, talk, or presentation to share 
 
 * Find out more about [Angular Copilot for AngularJS-to-Angular Migration](https://medium.com/angulardoc/angular-copilot-for-angularjs-to-angular-migration-270e78b9f241).
 
+* Learn more about using angular elements in this [Practical Guide to Angular Elements](https://nitayneeman.com/posts/a-practical-guide-to-angular-elements/).
+
 ## Talks
 
 * Hanyu Xiao, founder of AngularDoc, gave a wonderful talk at ng-conf 2018 on [streamlining the AngularJS to Angular migration using Angular Copilot](https://www.youtube.com/watch?time_continue=1&v=UkR78gNBKdc) code conversion tool.
