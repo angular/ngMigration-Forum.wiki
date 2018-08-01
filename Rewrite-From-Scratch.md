@@ -1,6 +1,6 @@
 ## Differences between AngularJS and Angular
 
-When choosing to rewrite your application in Angular, you may be asking yourself what the key differences are between the frameworks and what you will need to learn. To clarify any confusion between the two, we refer to: 
+When choosing to rewrite your application in Angular, you may be asking yourself what the key differences are between the frameworks and what you will need to learn. To clarify any confusion between the naming of both frameworks, we refer to them as: 
 
 <div class="alert is-helpful">
 
