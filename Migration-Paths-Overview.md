@@ -40,7 +40,7 @@ In contrast, a direct change approach is when you switch your router to an Angul
 
 ### Code Conversion
 
-There are some available tools, tutorials, and consultants your can use to help convert your AngularJS code to Angular. Automation can help speed up the upgrading process and identify bugs in your codebase. To learn more about available code conversion resources, visit the "Awesome Tools" sections of each in-depth migration page. Additionally, you can contact [consultants](https://github.com/ellamaolson/ngMigration-Forum/wiki/Consulting) to help upgrade your app for you. 
+There are some available tools, tutorials, and consultants your can use to help convert your AngularJS code to Angular. Automation can help speed up the upgrading process and identify bugs in your codebase. To learn more about available code conversion resources, visit the _Awesome Tools_ sections of each in-depth migration page. Additionally, you can contact [consultants](https://github.com/ellamaolson/ngMigration-Forum/wiki/Consulting) to help upgrade your app for you. 
 
 ## Rewriting From Scratch
 
