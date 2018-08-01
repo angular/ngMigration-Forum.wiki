@@ -8,7 +8,7 @@ There are several ways to migrate from AngularJS to Angular, whether it is throu
 
 Most paths take an incremental approach to migrating, where you upgrade one section of your application at a time and maintain a hybrid application that contains AngularJS and Angular. This approach eventually leads to an complete Angular application, where you have replaced all your old AngularJS features and built new features in Angular. The other approach is to do a direct rewrite of your application to Angular which allows you to have a fresh start, refactor, and try new techniques. To understand which approach is right for you, read the below descriptions of each migration path and visit their in-depth pages found in the sidebar. 
 
-## Incremental Migration
+### Incremental Migration
 
 Incremental migration allows AngularJS and Angular code to interoperate seamlessly. This means you don't have to do the upgrade work all at once, since there's a natural coexistence between the two frameworks during the transition period. This makes it possible to upgrade even large and complex applications without disrupting other business, because the work can be done collaboratively and spread over a period of time.
 
@@ -42,15 +42,15 @@ In contrast, a direct change approach is when you switch your router to an Angul
 
 There are some available tools, tutorials, and consultants your can use to help convert your AngularJS code to Angular. Automation can help speed up the upgrading process and identify bugs in your codebase. To learn more about available code conversion resources, visit the _Awesome Tools_ sections of each in-depth migration page. Additionally, you can contact [consultants](https://github.com/ellamaolson/ngMigration-Forum/wiki/Consulting) to help upgrade your app for you. 
 
-## [Rewriting From Scratch](https://github.com/ellamaolson/ngMigration-Forum/wiki/Rewrite-From-Scratch)
+### [Rewriting From Scratch](https://github.com/ellamaolson/ngMigration-Forum/wiki/Rewrite-From-Scratch)
 
 Though incremental migration can be great for large applications, smaller apps can find rewriting from scratch to be a simpler approach. Rewriting offers some unique benefits in that you can choose to do things differently this time and implement better practices along the way. You can restructure your application, refactor until your heart's content, and throw away unnecessary code. 
 
 You have the safety of knowing that the Angular platform is here to help you in every stage of building your application and there is so much more content today on developing Angular applications than ever before. Therefore, rewriting from scratch may be the easiest option for your application and offers you the opportunity to leave AngularJS forever. 
 
-## Other
+### Other
 
 These are less researched or upcoming potential migration paths. We ask that you provide links to other possible solutions, though we cannot confirm that these solutions are well-used or still maintained. Proceed with interest and caution. 
-### ng-metadata
+#### ng-metadata
 
 * Check out this github repo [ng-metadata](https://github.com/ngParty/ng-metadata) to use this opensource tool.
