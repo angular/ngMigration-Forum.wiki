@@ -30,7 +30,7 @@ With Angular elements, you can begin building your Angular app alongside downgra
 
 You will need to use ngUpgrade alongside angular elements to upgrade services, providers, and dependency injections. 
 
-### Routing
+### [Routing](https://github.com/ellamaolson/ngMigration-Forum/wiki/Routing)
 
 When developing Angular applications, you have the opportunity to build single-page applications (SPAs) using a router. SPAs load a single HTML page and dynamically updates the page as the user interacts with it. This in turn means that when you are migrating to Angular, you have to also migrate your router. There are a couple approaches to migrating your router, one is through hybrid routing and the other is a direct change. 
 
