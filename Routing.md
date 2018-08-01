@@ -8,7 +8,7 @@ One thing to keep in mind is that just because you used on AngularJS router over
 
 Additionally, the hybrid routing approach for both the built-in routers and the Ui-routers is reliant on [ngUpgrade](https://github.com/ellamaolson/ngMigration-Forum/wiki/ngUpgrade) to help migrate the rest of the app.
 
-## Built-in Hybrid Routering
+## Built-in Hybrid Routing
 
 When going through a hybrid routing approach, you add the Angular router after you have replaced all AngularJS components with their Angular counterparts. This way, you 
 
