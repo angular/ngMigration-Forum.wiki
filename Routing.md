@@ -10,7 +10,7 @@ Additionally, the hybrid routing approach for both the built-in routers and the 
 
 ## Built-in Hybrid Routing
 
-When going through a hybrid routing approach, you add the Angular router after you have replaced all AngularJS components with their Angular counterparts. This way, you 
+When adding the built-in Angular router to your SPA, you have to wait until you have replaced all AngularJS components with their Angular counterparts, even though you're still serving them from the AngularJS router. To learn more about using the built-in Angular router in your application, visit [Adding the Angular Router and Bootstrap](https://angular.io/guide/upgrade#adding-the-angular-router-and-bootstrap).
 
 ## UI Router Hybrid Routing
 
