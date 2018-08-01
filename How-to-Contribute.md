@@ -9,19 +9,18 @@ We would love for you to contribute to the ngMigration Forum and help make it ev
 
 ### Our Pledge
 
-As contributors and maintainers of ngMigration Forum, we pledge to respect everyone who contributes by posting issues, updating documentation, submitting pull requests, providing feedback in comments, and any other activities.
+As contributors and maintainers of ngMigration Forum, we pledge to respect everyone who contributes by updating documentation, posting issues, providing feedback in comments, and any other activities.
 
 Communication through any of upgrade channels (GitHub, mailing lists, Google+, Twitter, etc.) must be constructive and never resort to personal attacks, trolling, public or private harassment, insults, or other unprofessional conduct.
 
-We promise to extend courtesy and respect to everyone involved in this project regardless of gender, gender identity, sexual orientation, disability, age, race, ethnicity, religion, or level of experience. We expect anyone contributing to the Angular project to do the same.
+We promise to extend courtesy and respect to everyone involved in this project regardless of gender, gender identity, sexual orientation, disability, age, race, ethnicity, religion, or level of experience. We expect anyone contributing to the ngMigration Forum to do the same.
 
-If any member of the community violates this code of conduct, the maintainers of the Angular project may take action, removing issues, comments, and PRs or blocking accounts as deemed appropriate.
+If any member of the community violates this code of conduct, the maintainers of ngMigration Forum may take action, removing issues, comments, and documentation or blocking accounts as deemed appropriate.
 
 If you are subject to or witness unacceptable behavior, or have any other concerns, please email us at [conduct@angular.io](mailto:conduct@angular.io).
 
-
 ## Q&A
-Here is where you can finally ask all those nitty gritty or general upgrade questions and have experts respond. The issues tab will be our questions and answers section. Any closed issue means we have concluded a good answer and any open means they still need an answer.
+The Questions & Answers section is where you can finally ask all those nitty gritty or general upgrade questions and have experts respond. The issues tab will be our questions and answers section. Any closed issue means we have concluded a good answer and any open means they still need an answer.
 
 ### Submitting an Issue
 Before you submit an issue, please search the issue tracker, an issue for your problem could already exist.
@@ -39,17 +38,23 @@ We will be insisting on a minimal reproduce scenario in order to save maintainer
 You can file new issues by filling out our [new issue form](https://github.com/ellamaolson/ngMigration-Forum/issues/new).
 
 ## Adding Documentation
-This Wiki tab is where all documentation on upgrading, migration paths, available tools, and examples will live. Please follow the documentation guidelines below.
+The Wiki tab is where all documentation on upgrading, migration paths, available tools, and examples will live. Please follow the documentation guidelines below.
 
-Since this is an opensource forum, it is up to you to add new features, tools, or documentation. We request that you follow our guidelines when adding new features and removing existing features. Please refer to the [terminology]() and [reasons for removing]() pages when adding or removing documents.
+Since this is an opensource forum, it is up to you to add new features, tools, or documentation. We request that you follow the below guidelines and terminology when adding new features.
 
-
-## Terminology
-Please do not vere from the standard terminologies used in this document. To provide a clear standard for how to refer to certain terms, use this guide.
-
+### Terminology
 <div class="alert is-helpful">
 
   _Angular_ is the name for the Angular of today and tomorrow.<br />
   _AngularJS_ is the name for all 1.x versions of Angular.
 
 </div>
+
+#### New Tools, Articles, Talks, and Resources
+
+1. Include a link to the tool.
+2. A short (1-3) sentence description of what the tool does, who maintains it (open source or private), and use case for the tool.
+
+##### Example
+
+[Angular.io](https://angular.io/) is an open source guide to the Angular framework. It provides documentation, resources, a blog, and more supported by Google. Helpful to any web developer building a large or small Angular application. 
