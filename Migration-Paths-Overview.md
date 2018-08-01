@@ -50,6 +50,7 @@ You have the safety of knowing that the Angular platform is here to help you in 
 
 ## Other
 
+These are less researched or upcoming potential migration paths. We ask that you provide links to other possible solutions, though we cannot confirm that these solutions are well-used or still maintained. Proceed with interest and caution. 
 ### ng-metadata
 
 * Check out this github repo [ng-metadata](https://github.com/ngParty/ng-metadata) to use this opensource tool.
