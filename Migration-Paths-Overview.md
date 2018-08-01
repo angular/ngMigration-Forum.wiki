@@ -22,7 +22,7 @@ The ngUpgrade library in Angular is a very useful tool for upgrading anything bu
 
 Some applications will be easier to upgrade than others, and there are many ways to make it easier for yourself. It is necessary to prepare and align your AngularJS application with Angular even before beginning the upgrade process. These preparation steps are all about making the code more decoupled, more maintainable, and better aligned with modern development tools.
 
-### Angular Elements
+### [Angular Elements](https://github.com/ellamaolson/ngMigration-Forum/wiki/Angular-Elements)
 
 Angular elements are Angular components packaged as custom elements, a web standard for defining new HTML elements in a framework-agnostic way. Transforming a component to a custom element provides an easy path to creating dynamic HTML content in your Angular app. You can use these to either create new features or replace old AngularJS components with Angular components. 
 
@@ -42,12 +42,11 @@ In contrast, a direct change approach is when you switch your router to an Angul
 
 There are some available tools, tutorials, and consultants your can use to help convert your AngularJS code to Angular. Automation can help speed up the upgrading process and identify bugs in your codebase. To learn more about available code conversion resources, visit the _Awesome Tools_ sections of each in-depth migration page. Additionally, you can contact [consultants](https://github.com/ellamaolson/ngMigration-Forum/wiki/Consulting) to help upgrade your app for you. 
 
-## Rewriting From Scratch
+## [Rewriting From Scratch](https://github.com/ellamaolson/ngMigration-Forum/wiki/Rewrite-From-Scratch)
 
-Though incremental migration can be great for large applications, smaller apps can find rewriting from scratch to be a simpler approach. Rewriting offers some unique benefits in that you can choose to do things differently this time and implement better practices along the way. You can restructure your application, refactor until your heart's content, and throw away unnecessary code. You have the safety of knowing that Angular is a support platform where you can get help in any stage of your process because there is so much more content today about developing Angular applications than ever before.
+Though incremental migration can be great for large applications, smaller apps can find rewriting from scratch to be a simpler approach. Rewriting offers some unique benefits in that you can choose to do things differently this time and implement better practices along the way. You can restructure your application, refactor until your heart's content, and throw away unnecessary code. 
 
-However, medium and large applications will have a difficulty with rewriting from scratch because they cannot spend years 
-
+You have the safety of knowing that the Angular platform is here to help you in every stage of building your application and there is so much more content today on developing Angular applications than ever before. Therefore, rewriting from scratch may be the easiest option for your application and offers you the opportunity to leave AngularJS forever. 
 
 ## Other
 
