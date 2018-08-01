@@ -10,12 +10,14 @@ Additionally, the hybrid routing approach for both the built-in routers and the 
 
 ## Built-in Hybrid Routing
 
-When adding the built-in Angular router to your SPA, you have to wait until you have replaced all AngularJS components with their Angular counterparts, even though you're still serving them from the AngularJS router. To learn more about using the built-in Angular router in your application, visit [Adding the Angular Router and Bootstrap](https://angular.io/guide/upgrade#adding-the-angular-router-and-bootstrap).
+When adding the built-in Angular router to your SPA, you have to wait until you have replaced all AngularJS components with their Angular counterparts, even though you're still serving them from the AngularJS router. To begin setting up the Angular router, you need to add the <router-outlet> in a root component at the top of the applications component tree. To learn more about using the built-in Angular router in your application, visit [Adding the Angular Router and Bootstrap](https://angular.io/guide/upgrade#adding-the-angular-router-and-bootstrap).
 
 Additionally, you can learn more about the built-in angular router at [angular.io/guide/router](https://angular.io/guide/router).
 
 ## UI Router Hybrid Routing
 
 Your app will be hosted by AngularJS while you incrementally upgrade it to Angular. With @uirouter/angular-hybrid you can use either an Angular component or an AngularJS component/template as the view in a state definition. To learn more about using the UI-router Angular hybrid approach, visit [UI-Router angular-hybrid](https://github.com/ui-router/angular-hybrid).
+
+Additionally, you can learn more about the UI-router at [ui-router])https://ui-router.github.io/).
 
 ## Awesome Tools
