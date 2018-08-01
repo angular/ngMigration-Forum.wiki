@@ -36,7 +36,7 @@ When developing Angular applications, you have the opportunity to build single-p
 
 Hybrid routing is when you have both an AngularJS router and Angular router running at the same time on your application. This allows for an incremental migration through a hybrid application that hosts both frameworks at the same time, eventually leading to the final switch to your Angular router. Hybrid routing can be used when upgrading from the built-in AngularJS to Angular router or through the AngularJS ui-router to Angular ui-router. 
 
-In contrast, a direct change approach is when you switch your router to an Angular router as the last step after already having upgrade components and other contents of the application. Though this approach less commonly taken, it can be successful for smaller applications that are not as reliant on a hybrid state of their application. 
+In contrast, a direct change approach is useful when you are rewriting your application from scratch. If you want to maintain a SPA in your Angular application, then you will switch to the built-in Angular router. This approach can be successful for smaller applications that are not as reliant on a hybrid state of their application. 
 
 ### Code Conversion
 
