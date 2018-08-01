@@ -16,7 +16,6 @@ in three main areas: dependency injection, the DOM, and change detection.
 
 To learn more about ngUgprade, visit [angular.io/guide/upgrade](https://angular.io/guide/upgrade).
 
-
 ## Upgrade for Performance
 
 As described above, a main characteristic of `ngUpgrade` is ensuring that the AngularJS and Angular parts of a hybrid application interoperate seemlessly. This requires minimal effort from the developer, but may also result in more change detection cycles than would normally happen in a pure AngularJS or pure Angular application (as each framework tries to notify the other framework of any changes that it might or might not be interested in).
