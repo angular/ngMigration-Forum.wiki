@@ -9,7 +9,7 @@ We would love for you to contribute to the ngMigration Forum and help make it ev
 
 ### Our Pledge
 
-As contributors and maintainers of the upgrade project from AngularJS to Angular, we pledge to respect everyone who contributes by posting issues, updating documentation, submitting pull requests, providing feedback in comments, and any other activities.
+As contributors and maintainers of ngMigration Forum, we pledge to respect everyone who contributes by posting issues, updating documentation, submitting pull requests, providing feedback in comments, and any other activities.
 
 Communication through any of upgrade channels (GitHub, mailing lists, Google+, Twitter, etc.) must be constructive and never resort to personal attacks, trolling, public or private harassment, insults, or other unprofessional conduct.
 
