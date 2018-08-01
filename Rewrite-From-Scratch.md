@@ -17,6 +17,9 @@ The official documentation, guides, blogs, and resources provided by Angular to 
 #### [AngularJS to Angular Concepts: Quick Reference](https://angular.io/guide/ajs-quick-reference)
 A very helpful cheat sheet to transfer over some of your AngularJS knowledge to Angular. 
 
+#### [Stackblitz](https://stackblitz.com/)
+An online IDE for developing web applications and editing in your browser. Supports Angular and AngularJS v1.x.
+
 #### [AngularJS for Absolute Beginners article](https://medialoot.com/blog/angularjs-for-absolute-beginners/)
 A step-by-step guide on building your first Angular application. 
 
