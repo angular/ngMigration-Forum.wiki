@@ -1,10 +1,18 @@
-## How Hybrid Routing Works
+## Migrating Routers
 
+If you are using a router for your AngularJS application, then you will need to migrate to an Angular router. The two ways of migrating routers are to have either both routers present as in a hybrid routing approach or to directly switch routers. If you are incrementally migrating your application, a hybrid routing approach may be the only possible solution in order to support your existing AngularJS application and your new Angular parts. If you are rewriting from scratch, than a direct transition to the Angular router is the right approach for you. 
 
-## AngularJS + Angular Router
+Whether you built your single-page application (SPA) using the built-in AngularJS router or the AngularJS UI-router, you can migrate to an Angular router using the hybrid approach. The built-in AngularJS router collaborates with the built-in Angular router to host a hybrid application and the AngularJS UI-router does the same with the Angular UI-router. 
 
+One thing to keep in mind is that just because you used on AngularJS router over another does not mean you are married to it. You can always choose to use another AngularJS router before migrating to an Angular router. This switch just means some partial rewrites of the router. Then, you can begin hosting both the AngularJS and Angular frameworks from a hybrid routing approach. 
 
-## UI Router
+Additionally, the hybrid routing approach for both the built-in routers and the Ui-routers is reliant on [ngUpgrade](https://github.com/ellamaolson/ngMigration-Forum/wiki/ngUpgrade) to help migrate the rest of the app.
+
+## Built-in Hybrid Routering
+
+When going through a hybrid routing approach, you add the Angular router after you have replaced all AngularJS components with their Angular counterparts. This way, you 
+
+## UI Router Hybrid Routing
 
 
 ## Awesome Tools
