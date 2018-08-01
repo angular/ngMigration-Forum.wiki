@@ -14,6 +14,9 @@ What happens on top of this is that components and services managed by one
 framework can interoperate with those from the other framework. This happens
 in three main areas: dependency injection, the DOM, and change detection.
 
+To learn more about ngUgprade, visit [angular.io/guide/upgrade](https://angular.io/guide/upgrade).
+
+
 ## Upgrade for Performance
 
 As described above, a main characteristic of `ngUpgrade` is ensuring that the AngularJS and Angular parts of a hybrid application interoperate seemlessly. This requires minimal effort from the developer, but may also result in more change detection cycles than would normally happen in a pure AngularJS or pure Angular application (as each framework tries to notify the other framework of any changes that it might or might not be interested in).
@@ -43,9 +46,6 @@ If you run into some difficulties testing with ngUpgrade, visit some of the foll
 * [AngularJS unit tests fail with downgraded Angular components](https://github.com/angular/angular/issues/14263)
 
 ## Awesome Tools
-
-#### [Angular.io/guide/upgrade](https://angular.io/guide/upgrade) 
-The open source documentation provided by Angular on ngUpgrade. It provides necessary preparation steps, guidance for each section of ngUpgrade, an example application, and testing.
 
 #### [TypeWiz](https://github.com/urish/typewiz)
 TypeWiz to help convert your JavaScript code to Typescript by automatically including types where needed.
