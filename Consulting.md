@@ -12,3 +12,8 @@ Sam Julien has put together a comprehensive, step-by-step video course on ngUpgr
 
 AngularDoc product suite provides deep analysis of the AngularJS/Angular source code. Based on this semantic understanding of applications, it’s tools can automate many tasks including Angular project scaffolding and code generation. The desktop edition, Angular Copilot, has premium/paid features specifically for AngularJS migration available at [angulardoc.github.io](https://angulardoc.github.io/#/). Please see this [blog post](
 https://medium.com/angulardoc/angular-copilot-for-angularjs-to-angular-migration-270e78b9f241) for more information. 
+
+
+### Code With Dan
+
+Code With Dan offers multi-day onsite and online training courses to learn a Angular programming. Over a course, you will learn Angular and TypeScript single page application development. Training available at [codewithdan.com](https://codewithdan.com/products/angular-programming).
