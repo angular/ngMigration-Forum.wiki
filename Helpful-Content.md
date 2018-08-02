@@ -28,6 +28,8 @@ Here is where you can link your helpful article, talk, or presentation to share 
 
 * [Addicted to AngularJS](https://www.youtube.com/watch?v=RyY8Brjs-Hg) talk on how to use ngUpgrade by Pete Bacon Darwin and George Kalpakas at ng-conf 2017.
 
+* Rob Wormwald's talk on [Angular Elements Quick Start](https://www.youtube.com/watch?v=4u9_kdkvTsc) at ng-conf 2018.
+
 ## Tutorials
 
 * Sam Julien offers a helpful guide on [migrating AngularJS services to Angular using ngUpgrade](https://scotch.io/tutorials/migrate-your-angularjs-services-to-angular-with-ngupgrade).
