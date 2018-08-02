@@ -20,11 +20,10 @@ The basic steps we recommend to learning Angular are:
 3. Set up you development environment using a package manager.
 4. Build you first easy Angular application and run necessary tests. 
 
-
 ## Awesome Tools
 
-#### [Angular.io](https://angular.io/)
-The official documentation, guides, blogs, and resources provided by Angular to learn and use Angular.
+#### [Angular Quickstart Guide](https://angular.io/guide/quickstart)
+The official documentation and guide to set up your development environment and begin an Angular application.
 
 #### [AngularJS to Angular Concepts: Quick Reference](https://angular.io/guide/ajs-quick-reference)
 A very helpful cheat sheet to transfer over some of your AngularJS knowledge to Angular. 
