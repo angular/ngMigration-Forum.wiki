@@ -8,6 +8,8 @@ There are several ways to migrate from AngularJS to Angular, whether it is throu
 
 Most paths take an incremental approach to migrating, where you upgrade one section of your application at a time and maintain a hybrid application that contains AngularJS and Angular. This approach eventually leads to an complete Angular application, where you have replaced all your old AngularJS features and built new features in Angular. The other approach is to do a direct rewrite of your application to Angular which allows you to have a fresh start, refactor, and try new techniques. To understand which approach is right for you, read the below descriptions of each migration path and visit their in-depth pages found in the sidebar. 
 
+Additionally, try using [ngMigration Assistant](https://www.npmjs.com/package/ngma) to help determine which migration path is right for you. This tool scans your AngularJS application, provides a stats report on your app, and recommends a migration approach. 
+
 ### Incremental Migration
 
 Incremental migration allows AngularJS and Angular code to interoperate seamlessly. This means you don't have to do the upgrade work all at once, since there's a natural coexistence between the two frameworks during the transition period. This makes it possible to upgrade even large and complex applications without disrupting other business, because the work can be done collaboratively and spread over a period of time.
