@@ -52,6 +52,9 @@ TypeWiz to help convert your JavaScript code to Typescript by automatically incl
 #### [ng-lift](https://github.com/urish/ng-lift)
 ng-lift takes component, rename all the files according to the angular CLI guidelines and upgrade the templates!
 
+#### [ngMigration Assistant](https://www.npmjs.com/package/ngma)
+ngma will assist you in finding a migration path and identify which files need to be corrected to prepare for using ngUpgrade.
+
 ## Examples
 
 #### [Todo App](https://github.com/angular-upgrade-examples/todo-app/)
