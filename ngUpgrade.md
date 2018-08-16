@@ -65,3 +65,6 @@ The provided example in the angular.io docs to help exemplify the ngUgprading st
 
 #### [ng-rosetta project](https://github.com/thomsonreuters/FEF/tree/master/ng-rosetta) 
 A series of projects to demonstrate the various changes required to evolve an AngularJS application to Angular.
+
+#### [AngularJS to Angular](https://github.com/vizjerai/angularjs-to-angular)
+An example application setting up an AngularJS application into a hybrid Angular application with tests. 
