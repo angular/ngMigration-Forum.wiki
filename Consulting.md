@@ -16,4 +16,4 @@ https://medium.com/angulardoc/angular-copilot-for-angularjs-to-angular-migration
 
 ### Code With Dan
 
-Code With Dan offers multi-day onsite and online training courses to learn a Angular programming. Over a course, you will learn Angular and TypeScript single page application development. Training available at [codewithdan.com](https://codewithdan.com/products/angular-programming).
+Code With Dan offers multi-day onsite and online training courses to learn Angular programming. Over a course, you will learn Angular and TypeScript single page application development. Training available at [codewithdan.com](https://codewithdan.com/products/angular-programming).
