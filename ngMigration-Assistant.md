@@ -1,4 +1,4 @@
-ngMigration Assistant is a command-line tool that analyzes an AngularJS application and recommends a migration path. It provides statistics on the complexity, size, and patterns of an app. It outlines the necessary preparation work for migrating to Angular.
+**[ngMigration Assistant](https://github.com/ellamaolson/ngMigration-Assistant)** is a command-line tool that analyzes an AngularJS application and recommends a migration path. It provides statistics on the complexity, size, and patterns of an app. It outlines the necessary preparation work for migrating to Angular.
 
 Use this tool to identify which migration approach is right for your AngularJS application. 
 
@@ -14,5 +14,4 @@ First the tool provides statistics about what was detected in the application. I
 
 ![image](https://user-images.githubusercontent.com/27384475/46592281-0134f680-ca76-11e8-80aa-03549ceae15b.png)
 
-To learn more, visit [ngMigration Assitant](https://github.com/ellamaolson/ngMigration-Assistant).
 
