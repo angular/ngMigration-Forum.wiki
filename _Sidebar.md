@@ -1,6 +1,7 @@
 ![](https://angular.io/assets/images/logos/angular/logo-nav@2x.png) 
 
 * [Home](https://github.com/ellamaolson/BetaForum/wiki)
+* [ngMigration Assistant](https://github.com/angular/ngMigration-Forum/wiki/ngMigration-Assistant)
 * [Why Upgrade?](https://github.com/ellamaolson/BetaForum/wiki/Why-Upgrade%3F)
 * [Migration Paths Overview](https://github.com/ellamaolson/ngMigration-Forum/wiki/Migration-Paths-Overview)
 * [ngUpgrade](https://github.com/ellamaolson/ngMigration-Forum/wiki/ngUpgrade)
