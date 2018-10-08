@@ -1,6 +1,8 @@
 **Welcome to the ngMigration Forum Wiki!**
 
-Here you can find all the resources on migrating from AngularJS to Angular. We have consolidated all the migration paths we know of today and awesome tools to help you throughout your migration. You can find resources on why to upgrade, ngUpgrade, hybrid routing, angular elements, code conversion, rewriting in Angular, and much more. Head to [Migration Paths Overview](https://github.com/ellamaolson/ngMigration-Forum/wiki/Migration-Paths-Overview) to find out more about these upgrade paths.
+Here you can find all the resources on migrating from AngularJS to Angular. We have consolidated all the migration paths we know of today and awesome tools to help you throughout your migration. Discover which migration approach is right for your application with **[ngMigration Assistant](https://github.com/angular/ngMigration-Forum/wiki/ngMigration-Assistant)**. 
+
+Find helpful resources on why to upgrade, ngUpgrade, hybrid routing, angular elements, code conversion, rewriting in Angular, and much more. Head to **[Migration Paths Overview](https://github.com/ellamaolson/ngMigration-Forum/wiki/Migration-Paths-Overview)** to learn more about these upgrade paths.
 
 We encourage you to contribute to this forum if you have some helpful insights, tools, questions, or answers surrounding upgrading. When adding new content, please follow these guidelines and refer to [How to Contribute](https://github.com/ellamaolson/ngMigration-Forum/wiki/How-to-Contribute).
 
