@@ -22,4 +22,4 @@ Code With Dan offers multi-day onsite and online training courses to learn Angul
 
 Alain Chautard (Angular GDE) offers on-site classes as well as remote consulting and mentoring to help web development teams get started with Angular, as well as assistance in upgrading from Angular JS.
 Alain provides code reviews, one-on-one mentoring, architecture guidance, and can also help you tackle the most complex tasks in your projects.
-You can reach out to Alain at [angulartraining.com](https://www.angulartraining.com) as well as find his free content on his [Angular blog] (https://blog.angulartraining.com).
+You can reach out to Alain at [angulartraining.com](https://www.angulartraining.com) as well as find his free content on his [Angular blog](https://blog.angulartraining.com).
