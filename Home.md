@@ -1,6 +1,6 @@
 **Welcome to the ngMigration Forum Wiki!**
 
-**[Slides |](https://docs.google.com/presentation/d/16ZiKx5LMlDJCLdKHL0lbfszhghzH7qaQRjJTRutjUSw/edit?usp=sharing)** Angular Mix 2018 on Migrating from AngularJS to Angular to discuss this forum. 
+**[Slides |](https://docs.google.com/presentation/d/1g-0ZQTZaZfZtyWTt6iwUjDOzJMj2vcpDCPNsJOBhcm8/preview)** AngularConnect 2018 on Migrating from AngularJS to Angular to discuss this forum. 
 
 Here you can find all the resources on migrating from AngularJS to Angular. We have consolidated all the migration paths we know of today and awesome tools to help you throughout your migration. Discover which migration approach is right for your application with **[ngMigration Assistant](https://github.com/angular/ngMigration-Forum/wiki/ngMigration-Assistant)**. 
 
