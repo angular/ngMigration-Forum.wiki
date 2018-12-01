@@ -28,6 +28,8 @@ Here is where you can link your helpful article, talk, or presentation to share 
 
 ## Talks
 
+* [Presentation](https://nitayneeman.com/posts/all-talks-from-angular-connect-over-the-years-2015-and-2018/?fbclid=IwAR0QmvJIisTXR57MBcuyhRQHqmvRjOWHRJEDX0rWNXclGncBCX6wvcrQDKU#migrating-from-angularjs-to-angular) at Angular Connect 2018 on this forum and all presentations from Angular Connect 2015-2018. 
+
 * Hanyu Xiao, founder of AngularDoc, gave a wonderful talk at ng-conf 2018 on [streamlining the AngularJS to Angular migration using Angular Copilot](https://www.youtube.com/watch?time_continue=1&v=UkR78gNBKdc) code conversion tool.
 
 * [ngUpgradeLite release](https://www.youtube.com/watch?v=kWKiY8CWzbs) at AngularMix in 2017 by Misko Hevery.
