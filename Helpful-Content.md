@@ -26,6 +26,8 @@ Here is where you can link your helpful article, talk, or presentation to share 
 
 * [Long-term support AngularJS viable alternatives](https://www.monterail.com/blog/long-term-support-angularjs-viable-alternatives) iterates over the possible paths to take to move away from AngularJS.
 
+* [How Capital One is Using Angular Elements to Upgrade from AngularJS to Angular](https://medium.com/capital-one-tech/capital-one-is-using-angular-elements-to-upgrade-from-angularjs-to-angular-42f38ef7f5fd) by TJ Seaman
+
 ## Talks
 
 * [Presentation](https://nitayneeman.com/posts/all-talks-from-angular-connect-over-the-years-2015-and-2018/?fbclid=IwAR0QmvJIisTXR57MBcuyhRQHqmvRjOWHRJEDX0rWNXclGncBCX6wvcrQDKU#migrating-from-angularjs-to-angular) at Angular Connect 2018 on this forum and all presentations from Angular Connect 2015-2018. 
@@ -37,6 +39,8 @@ Here is where you can link your helpful article, talk, or presentation to share 
 * [Addicted to AngularJS](https://www.youtube.com/watch?v=RyY8Brjs-Hg) talk on how to use ngUpgrade by Pete Bacon Darwin and George Kalpakas at ng-conf 2017.
 
 * Rob Wormwald's talk on [Angular Elements Quick Start](https://www.youtube.com/watch?v=4u9_kdkvTsc) at ng-conf 2018.
+
+* [Finding the Right Path from AngularJS to Angular](https://www.youtube.com/watch?v=VAx2N5GSIqY) by Sam Julien at [Angular Finland's](http://www.angular.fi) Big Hangout 2019
 
 ## Tutorials
 
